@@ -4,7 +4,7 @@
     <title>ICU Scope</title>
     <link>https://awzy9.github.io/icu-scope/</link>
     <description>Daily-updated ICU/critical-care literature and FOAMed, organized by organ system.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 11:15:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 11:30:12 +0000</lastBuildDate>
     <item>
       <title>Consent for intensive care research involving adults who lack decision-making capacity: A jurisdictional analysis of Australia's fragmented framework.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43068288/</link>
@@ -25,6 +25,13 @@
       <guid isPermaLink="false">pmid:43061235</guid>
       <category>Renal</category>
       <description>Observational analyses of renal replacement therapy (RRT) use in intensive care unit (ICU) patients with acute kidney injury (AKI) are limited by the circularity between Kidney Disease: Improving Global Outcomes (KDIGO) AKI staging and RRT exposure. Retrospective cohort study of adults who developed AKI in 12 Queensland ICUs, Australia, from January 2015 to December 2021, with severity staged by KDIGO criteria with the RRT criterion removed. The primary outcome was the RRT utilisation proportion</description>
+    </item>
+    <item>
+      <title>Usual care fluid management and acceptability of protocolised fluid removal: A process evaluation of the NEPTUNE trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43105919/</link>
+      <guid isPermaLink="false">pmid:43105919</guid>
+      <category>Renal</category>
+      <description>To examine usual care practices in fluid management during continuous renal replacement therapy (CRRT) for critically ill patients with acute kidney injury, and to explore the prospective acceptability of protocolised fluid removal. A sequential exploratory mixed-methods study employed focus groups, semistructured interviews, followed by an electronic survey. The Action, Actor, Context, Target, Time (AACTT) framework was utilised to specify behaviors and practices of nurses and doctors. Qualitat</description>
     </item>
     <item>
       <title>Resuscitation of the Trauma Patient.</title>
@@ -244,6 +251,13 @@
       <description>Rapid response vehicles (RRVs) are advanced life support resources similar to mobile intensive care units (MICUs), but without patient transport capacity; therefore, they require support from a basic life support ambulance for transport to hospital. In this study, we evaluated whether the RRV care model delays stroke-code care times compared with MICUs and compared their diagnostic accuracy. We conducted a retrospective study of stroke codes with a known onset time attended by SUMMA-112 during 2</description>
     </item>
     <item>
+      <title>EMCrit 439 – An Airway Discussion with Nick Chrimes</title>
+      <link>https://emcrit.org/emcrit/airway-nick-chrimes/</link>
+      <guid isPermaLink="false">https://emcrit.org/emcrit/airway-nick-chrimes/</guid>
+      <category>EMCrit</category>
+      <description>Tube Confirmation PUMA Guidelines for Endotracheal Tube Confirmation The Four Criteria for Sustained Exhaled CO₂ To confirm proper tracheal placement using capnography under PUMA guidelines, all four of the following conditions must be met: [1] Waveform Direction: The CO₂ level rises during exhalation and falls during inspiration. Consistency: The amplitude remains consistent or increases over […]</description>
+    </item>
+    <item>
       <title>Core Competencies in General Intensive Care Ultrasound (GenIUS): a Delphi Study</title>
       <link>https://clinicaltrials.gov/study/NCT07917988</link>
       <guid isPermaLink="false">https://clinicaltrials.gov/study/NCT07917988</guid>
@@ -410,20 +424,6 @@
       <guid isPermaLink="false">pmid:43099259</guid>
       <category>This Week</category>
       <description>During perioperative hypovolemic stress, impaired electrolyte-free water excretion may increase the risk of hyponatremia during intravenous maintenance-fluid therapy. Given the clinical relevance of this risk, we compared the effects of three maintenance fluids differing in tonicity and composition on plasma sodium (p-Na) concentrations in a porcine model of controlled hemorrhage and resuscitation. The primary outcome was the change in p-Na from baseline (T1) to study completion (T6). Twenty-fou</description>
-    </item>
-    <item>
-      <title>Opioid administration prior to in-hospital cardiac arrest.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43098505/</link>
-      <guid isPermaLink="false">pmid:43098505</guid>
-      <category>This Week</category>
-      <description>Opioid administration is common in hospitalised patients. The opioid antagonist naloxone has been proposed as a potential adjunct during cardiopulmonary resuscitation. We aimed to describe opioid exposure within 24 hours before in-hospital cardiac arrest (IHCA) and explore associations with outcomes. Retrospective observational study on all adult (≥18 years) IHCA during 2024 across nine hospitals in southernmost Sweden, registered in the Swedish Registry for Cardiopulmonary Resuscitation. Opioid</description>
-    </item>
-    <item>
-      <title>MRI-Derived Spatial Patterns of Post-Cardiac Arrest Brain Injury Are Associated With Cerebral Oxygenation Dynamics.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43098504/</link>
-      <guid isPermaLink="false">pmid:43098504</guid>
-      <category>This Week</category>
-      <description>Post-cardiac arrest brain injury (PCABI) varies substantially in severity and anatomical distribution between patients. We evaluated whether anatomically resolved diffusion-weighted MRI (DWI) lesion patterns are associated with cerebral oxygenation following cardiac arrest. We conducted a retrospective study of 24 patients with PCABI who underwent brain MRI and intraparenchymal neuromonitoring. Ischemic lesion burden was quantified as the percentage of tissue with an apparent diffusion coefficie</description>
     </item>
   </channel>
 </rss>
