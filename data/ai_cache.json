@@ -395,14 +395,6 @@
     "significance": "This study's findings have the potential to improve patient outcomes by enabling precision therapies tailored to individual inflammatory phenotypes in severe pneumonia.",
     "rounds_takeaway": "Consider using anti-inflammatory interventions in patients with a hyperinflammatory phenotype."
   },
-  "pmid:42399992": {
-    "summary": "Researchers implemented a sustainable protocol for administering 4 common β-lactam antibiotics in ICU patients, using the highest stable concentration for continuous infusion. This reduced greenhouse gas emissions by 52%, plastic consumption by 48%, and treatment costs by 48%. The protocol also saved nursing time.",
-    "significance": "This study highlights the potential for reducing the environmental impact of antibiotic administration in ICUs, which is crucial for sustainability and cost-effectiveness in critical care."
-  },
-  "pmid:42365321": {
-    "summary": "Researchers studied 492 ICU patients with candidemia and found three distinct phenotypes with different outcomes. Phenotype 1 had high mortality due to severe immunosuppression, Phenotype 2 had high mortality in elderly cirrhotic patients, and Phenotype 3 had lower mortality in younger patients with catheter-related candidemia.",
-    "significance": "This study helps clinicians understand the heterogeneity of candidemia in ICU patients and identify patients at higher risk of mortality, allowing for more personalized treatment and care."
-  },
   "pmid:42150112": {
     "clinical_question": "Does 4% tetrasodium EDTA locking fluid reduce central venous access device-associated infections, occlusions, and thrombolytic use in adults treated in an intensive care unit?",
     "background": "Use of central venous access devices can result in catheter-associated bloodstream infection, catheter occlusion, and catheter-related venous thrombosis.",

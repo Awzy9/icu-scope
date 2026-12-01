@@ -398,5 +398,44 @@
    "possible spotlight / cache key pmid:43031358"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-01T20:09:39+00:00",
+  "kind": "registry_status_changed",
+  "content_id": "ev_1ff0bf5c95e9",
+  "title": "Phase 2a Multiple Ascending Dose Study in Hospitalized Patients With Pneumonia.",
+  "pmid": "",
+  "doi": "",
+  "detail": "ACTIVE_NOT_RECRUITING -> COMPLETED",
+  "derived_content": [
+   "displayed in: trials"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-01T20:09:49+00:00",
+  "kind": "registry_status_changed",
+  "content_id": "ev_2e01538d3911",
+  "title": "Effect of Protocolized Magnesium Replacement on Mortality and Atrial Fibrillation in Critically Ill Patients",
+  "pmid": "",
+  "doi": "",
+  "detail": "RECRUITING -> ACTIVE_NOT_RECRUITING",
+  "derived_content": [
+   "displayed in: trials"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-01T20:10:25+00:00",
+  "kind": "registry_status_changed",
+  "content_id": "ev_64a1c8340528",
+  "title": "Fibrinogen-to-Albumin Ratio as a Predictor of Acute Respiratory Distress Syndrome in Traumatic Brain Injury",
+  "pmid": "",
+  "doi": "",
+  "detail": "RECRUITING -> ACTIVE_NOT_RECRUITING",
+  "derived_content": [
+   "displayed in: trials"
+  ],
+  "notified": false
  }
 ]
