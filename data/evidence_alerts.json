@@ -437,5 +437,70 @@
    "displayed in: trials"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-03T01:25:07+00:00",
+  "kind": "approved_content_changed",
+  "content_id": "ev_2f3c4e776916",
+  "title": "Multidrug-Resistant Stenotrophomonas maltophilia Infections in Critically Ill and Immunocompromised Patients: Clinical Characteristics and Therapeutic Outcomes.",
+  "pmid": "42967515",
+  "doi": "10.1016/j.ijid.2026.109221",
+  "detail": "Source text/title/DOI changed; approved version retained pending review",
+  "derived_content": [
+   "possible spotlight / cache key pmid:42967515"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-03T01:25:08+00:00",
+  "kind": "approved_content_changed",
+  "content_id": "ev_540a3c19b37b",
+  "title": "Exogenous Ketone Supplementation in ICU Delirium",
+  "pmid": "",
+  "doi": "",
+  "detail": "Source text/title/DOI changed; approved version retained pending review",
+  "derived_content": [],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-03T01:26:05+00:00",
+  "kind": "source_metadata_changed",
+  "content_id": "ev_8cb84c5eb633",
+  "title": "Association between Candidozyma auris candiduria and subsequent candidemia in colonized critically ill patients: a nine-year cohort study.",
+  "pmid": "43071406",
+  "doi": "10.1093/mmy/myag128",
+  "detail": "Title/DOI changed at source",
+  "derived_content": [
+   "displayed in: categories/infectious-sepsis",
+   "possible spotlight / cache key pmid:43071406"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-03T01:26:29+00:00",
+  "kind": "source_metadata_changed",
+  "content_id": "ev_91a960d78b11",
+  "title": "Does critical care training explain higher survival after out-of-hospital cardiac arrest?, Letter to the Editor.",
+  "pmid": "43039097",
+  "doi": "10.1016/j.resuscitation.2026.111395",
+  "detail": "Title/DOI changed at source",
+  "derived_content": [
+   "displayed in: categories/cardiovascular",
+   "possible spotlight / cache key pmid:43039097"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-03T01:26:41+00:00",
+  "kind": "registry_status_changed",
+  "content_id": "ev_bdf8a318a2b6",
+  "title": "Induction Agent Choice With Early Mortality and Prognostic Outcomes in Critically Ill Patients",
+  "pmid": "",
+  "doi": "",
+  "detail": "COMPLETED -> TERMINATED",
+  "derived_content": [
+   "displayed in: trials"
+  ],
+  "notified": false
  }
 ]
