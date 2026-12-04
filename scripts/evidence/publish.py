@@ -1,5 +1,6 @@
 """Publication gate: which records may be shown, what the public sees, what AI text is allowed."""
 from .ledger import VISIBLE_STATES, PROTECTIVE, now_iso
+from .normalize import norm_doi
 
 CLASS_LABELS = {
     "original_research": "Original research", "evidence_synthesis": "Evidence synthesis (systematic review / meta-analysis)",
@@ -14,6 +15,12 @@ PROMOTION_SECTIONS = {"trending", "this_week", "spotlight", "guidelines", "trial
 STRICT_PROMOTION = {"trending", "this_week"}      # must be published/updated (i.e. approved) to be featured
 # Sections that must never contain retracted / under-investigation / EoC items. (Legacy items awaiting
 # review may still appear in Guideline Watch / Trial lists; they are labelled, not featured.)
+
+
+def _doi_from_url(article):
+    """Preprints carry their DOI only in the doi.org URL (see pipeline.verification_view)."""
+    url = str(article.get("url") or "").lower()
+    return norm_doi(url) if "doi.org/" in url else ""
 
 
 def classify(article, section):
@@ -166,7 +173,7 @@ def safety_check(output, ledger, sections_of=None):
             add("critical" if rec["state"] in PROTECTIVE else "warning", "unpromotable_promoted", f"Item in state '{rec['state']}' shown in {sec_root}", ref)
         if rec["content_class"] in ("original_research", "evidence_synthesis", "review", "guideline") and not a.get("title"):
             add("critical", "missing_field", "Missing title", ref)
-        if rec["content_class"] in ("original_research", "evidence_synthesis", "guideline") and not (a.get("pmid") or a.get("doi")):
+        if rec["content_class"] in ("original_research", "evidence_synthesis", "guideline") and not (a.get("pmid") or a.get("doi") or _doi_from_url(a)):
             add("critical", "missing_field", "Clinical publication without PMID or DOI", ref)
         if rec["source_verification"]["status"] == "failed":
             add("critical", "failed_verification_published", "Item with failed source verification is published", ref)
