@@ -389,12 +389,6 @@
     "summary": "This study compared the accuracy of the FreeStyle Libre 2 system and capillary glucometry to central laboratory glucose in critically ill patients requiring insulin therapy. The FreeStyle Libre 2 showed comparable numerical accuracy and consistently reliable clinical performance. A total of 157 paired measurements were collected.",
     "significance": "This study's findings support the potential use of the FreeStyle Libre 2 system as an alternative to capillary glucose monitoring in the ICU, but more studies are needed to confirm its effectiveness in preventing hypoglycemia."
   },
-  "pmid:42535902": {
-    "key_stats": "n=548, RR not reported, ARR not reported, ARR not reported, RRR not reported, NNT not reported, p not reported, CI not reported",
-    "summary": "Researchers identified two inflammatory phenotypes in patients with severe pneumonia: a hyperinflammatory phenotype with worse outcomes and a hypoinflammatory phenotype with better outcomes. They also developed a mouse model that mimics these phenotypes and found that anti-inflammatory interventions only benefited the more inflamed mice. This study provides a framework for developing targeted therapies for critical illness.",
-    "significance": "This study's findings have the potential to improve patient outcomes by enabling precision therapies tailored to individual inflammatory phenotypes in severe pneumonia.",
-    "rounds_takeaway": "Consider using anti-inflammatory interventions in patients with a hyperinflammatory phenotype."
-  },
   "pmid:42150112": {
     "clinical_question": "Does 4% tetrasodium EDTA locking fluid reduce central venous access device-associated infections, occlusions, and thrombolytic use in adults treated in an intensive care unit?",
     "background": "Use of central venous access devices can result in catheter-associated bloodstream infection, catheter occlusion, and catheter-related venous thrombosis.",
