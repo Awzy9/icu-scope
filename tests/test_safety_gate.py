@@ -73,6 +73,13 @@ class TestSafetyGate(GateCase):
         a = self.out["categories"][0]["articles"][0]; a["title"] = ""; a["pmid"] = ""; a["doi"] = ""
         self.assertIn("missing_field", self.codes())
 
+    def test_doi_only_in_url_is_an_identifier(self):
+        a = self.out["categories"][0]["articles"][0]
+        a["pmid"] = ""; a["doi"] = ""; a["url"] = "https://doi.org/10.64898/2026.11.18.26368330"
+        self.assertNotIn("missing_field", self.codes())
+        a["url"] = "https://example.org/no-identifier"
+        self.assertIn("missing_field", self.codes())
+
     def test_published_but_failed_verification_is_critical(self):
         self.p.rec_for(self.a)["source_verification"]["status"] = "failed"
         self.assertTrue({"failed_verification_published", "invisible_published"} & self.codes())
