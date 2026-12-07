@@ -535,5 +535,20 @@
   "detail": "Source text/title/DOI changed; approved version retained pending review",
   "derived_content": [],
   "notified": false
+ },
+ {
+  "ts": "2026-12-07T12:34:26+00:00",
+  "kind": "source_metadata_changed",
+  "content_id": "ev_a58d8c6e87d4",
+  "title": "In vitro activity of imipenem/relebactam against Enterobacterales isolates from China: results from the Study of Monitoring Antimicrobial Resistance Trends (SMART), 2020-2022.",
+  "pmid": "42950986",
+  "doi": "10.1016/j.jgar.2026.10.005",
+  "detail": "Title/DOI changed at source",
+  "derived_content": [
+   "displayed in: categories/respiratory",
+   "displayed in: categories/infectious-sepsis",
+   "possible spotlight / cache key pmid:42950986"
+  ],
+  "notified": false
  }
 ]

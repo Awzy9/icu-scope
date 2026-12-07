@@ -1,49 +1,49 @@
 {
- "generated_at": "2026-12-06T11:18:10+00:00",
+ "generated_at": "2026-12-07T12:41:29+00:00",
  "health": "attention_needed",
  "problems": [
-  "1116 articles awaiting editorial verification beyond 14 days"
+  "1140 articles awaiting editorial verification beyond 14 days"
  ],
  "operational_health": "healthy",
  "operational_problems": [],
- "editorial_backlog_count": 1116,
- "last_successful_retrieval": "2026-12-06T11:18:10+00:00",
- "last_run": "2026-12-06T11:18:10+00:00",
+ "editorial_backlog_count": 1140,
+ "last_successful_retrieval": "2026-12-07T12:41:29+00:00",
+ "last_run": "2026-12-07T12:41:29+00:00",
  "this_run": {
-  "new_discovered": 67,
-  "retrieved": 67,
-  "rejected": 2,
+  "new_discovered": 34,
+  "retrieved": 34,
+  "rejected": 8,
   "duplicates": 0,
-  "relevance_uncertain": 21,
+  "relevance_uncertain": 11,
   "strategies_ok": 77,
   "strategies_failed": [],
   "query_warnings": []
  },
  "totals": {
-  "discovered": 4831,
-  "retrieved": 4831,
-  "awaiting_verification": 1490,
+  "discovered": 4865,
+  "retrieved": 4865,
+  "awaiting_verification": 1499,
   "approved": 0,
-  "published": 2678,
+  "published": 2692,
   "duplicate": 8,
-  "rejected": 655,
+  "rejected": 666,
   "pending_retry": 0
  },
  "by_status": {
   "discovered": 0,
   "retrieved": 0,
-  "awaiting_verification": 1490,
+  "awaiting_verification": 1499,
   "approved": 0,
-  "published": 2678,
+  "published": 2692,
   "duplicate": 8,
-  "rejected": 655,
+  "rejected": 666,
   "retrieval_failed": 0,
   "pending_retry": 0
  },
  "rejection_reasons": {
-  "paediatric/neonatal population (out of scope per editorial policy)": 26,
-  "paediatric/neonatal population (out of scope per existing editorial policy)": 598,
-  "correction/retraction notice, not primary evidence (tracked against the original": 31,
+  "paediatric/neonatal population (out of scope per editorial policy)": 29,
+  "paediatric/neonatal population (out of scope per existing editorial policy)": 605,
+  "correction/retraction notice, not primary evidence (tracked against the original": 32,
   "duplicate of PMID 42832436": 1,
   "duplicate of PMID 43069460": 1,
   "duplicate of PMID 42832427": 1,
@@ -56,22 +56,22 @@
  "failed_requests": [],
  "pending_retry": [],
  "reconciliation": {
-  "discrepancies": 1116,
+  "discrepancies": 1140,
   "recoverable": 0,
-  "unrecoverable": 1116,
+  "unrecoverable": 1140,
   "stages": {
-   "discovered": 4831,
-   "retrieved": 4831,
-   "stored": 4168,
-   "verification_record": 4168,
-   "displayed": 872
+   "discovered": 4865,
+   "retrieved": 4865,
+   "stored": 4191,
+   "verification_record": 4191,
+   "displayed": 874
   },
-  "strategy_gap_found_only_by_europepmc": 595,
+  "strategy_gap_found_only_by_europepmc": 602,
   "top": [
    {
     "pmid": "42880916",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required)",
+    "detail": "pending_review for 36 days (editorial review required)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "[Correlation between acute kidney injury diagnosed by serum creatinine and urine output criteria and short-term prognosis in critically ill patients following non-cardiac surgery]."
@@ -79,7 +79,7 @@
    {
     "pmid": "42953146",
     "type": "stalled_awaiting",
-    "detail": "unverified for 35 days (source verification failed - rechecked on schedule)",
+    "detail": "unverified for 36 days (source verification failed - rechecked on schedule)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "[Clinical characteristics and in-hospital outcomes of patients receiving antithrombotic therapy in a cardiac intensive care unit in sub-Saharan Africa: a retrospective comparative study at the Cardiology Institute of Abidjan]."
@@ -87,7 +87,7 @@
    {
     "pmid": "42933954",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required)",
+    "detail": "pending_review for 36 days (editorial review required)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Revisiting Rest: Evidence-Based Shifts in Adult Intensive Care Unit Early Mobility."
@@ -95,7 +95,7 @@
    {
     "pmid": "42933953",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required)",
+    "detail": "pending_review for 36 days (editorial review required)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Intensive Care Unit Delirium in Critically Ill Adults: Evidence-Based Approaches to Prevention and Management."
@@ -103,7 +103,7 @@
    {
     "pmid": "42933952",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required)",
+    "detail": "pending_review for 36 days (editorial review required)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Intensive Care Unit Liberation: Transforming Critical Care Through the ABCDEF Bundle."
@@ -111,7 +111,7 @@
    {
     "pmid": "42908551",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required)",
+    "detail": "pending_review for 36 days (editorial review required)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Development and validation of an interpretable machine learning model for predicting early acute kidney injury and altered consciousness in cardiac surgery patients admitted to the intensive care unit: a retrospective study."
@@ -119,7 +119,7 @@
    {
     "pmid": "42901492",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required)",
+    "detail": "pending_review for 36 days (editorial review required)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Intensivists' Perspectives and Practices on Palliative Care in the ICU: A Nationwide Survey in Korea."
@@ -127,7 +127,7 @@
    {
     "pmid": "42879586",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required (ICU relevance uncertain))",
+    "detail": "pending_review for 36 days (editorial review required (ICU relevance uncertain))",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "From muscle dysfunction to functionality: challenges and pathways for rehabilitation in critically ill patients."
@@ -135,7 +135,7 @@
    {
     "pmid": "42878854",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required (ICU relevance uncertain))",
+    "detail": "pending_review for 36 days (editorial review required (ICU relevance uncertain))",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Reply to the letter to the editor: comment on \"Usefulness of the phase angle for inflammation criteria of the global leadership initiative on malnutrition in critically ill patients\"."
@@ -143,7 +143,7 @@
    {
     "pmid": "42877248",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required (ICU relevance uncertain))",
+    "detail": "pending_review for 36 days (editorial review required (ICU relevance uncertain))",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Population Pharmacokinetics and Exposure-Response Analysis of Voriconazole in ICU and Non-ICU Hospitalized Adults."
@@ -151,7 +151,7 @@
    {
     "pmid": "42876967",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required)",
+    "detail": "pending_review for 36 days (editorial review required)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Antibiotic prescribing appropriateness among critically ill patients at a single tertiary care center in the United Arab Emirates: a retrospective cohort study."
@@ -159,7 +159,7 @@
    {
     "pmid": "42876204",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required (ICU relevance uncertain))",
+    "detail": "pending_review for 36 days (editorial review required (ICU relevance uncertain))",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Letter to the Editor: Association Between Fluid Overload and Pressure Injuries in ICU Patients With Sepsis: A Retrospective Cohort Study."
@@ -167,7 +167,7 @@
    {
     "pmid": "42875877",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required (ICU relevance uncertain))",
+    "detail": "pending_review for 36 days (editorial review required (ICU relevance uncertain))",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "Systematic CRS-R-based Evaluation of Disorders of Consciousness in the ICU: Development and Evolution of a Multidisciplinary Program."
@@ -175,7 +175,7 @@
    {
     "pmid": "42875287",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required (ICU relevance uncertain))",
+    "detail": "pending_review for 36 days (editorial review required (ICU relevance uncertain))",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "EACTS/STS/AATS Guidelines on Temporary Mechanical Circulatory Support in Adult Cardiac Surgery: An Expert Analysis for Cardiothoracic Anesthesia and Critical Care."
@@ -183,7 +183,7 @@
    {
     "pmid": "42875155",
     "type": "stalled_awaiting",
-    "detail": "pending_review for 35 days (editorial review required)",
+    "detail": "pending_review for 36 days (editorial review required)",
     "recoverable": false,
     "action": "editorial/verification attention needed",
     "title": "[The dignity of older people put to the test in critical care]."
@@ -193,201 +193,190 @@
  "specialties": {
   "general-critical-care": {
    "label": "General critical care",
-   "total_discovered": 2912,
-   "relevant_or_review": 2544,
-   "published": 1818,
-   "new_this_run": 30
+   "total_discovered": 2941,
+   "relevant_or_review": 2563,
+   "published": 1832,
+   "new_this_run": 27
   },
   "ventilation-resp-failure": {
    "label": "Mechanical ventilation & respiratory failure",
-   "total_discovered": 1085,
-   "relevant_or_review": 901,
-   "published": 723,
-   "new_this_run": 15
+   "total_discovered": 1094,
+   "relevant_or_review": 910,
+   "published": 729,
+   "new_this_run": 5
   },
   "ards": {
    "label": "ARDS",
-   "total_discovered": 197,
-   "relevant_or_review": 182,
+   "total_discovered": 198,
+   "relevant_or_review": 183,
    "published": 150,
-   "new_this_run": 1
+   "new_this_run": 0
   },
   "sepsis": {
    "label": "Sepsis & septic shock",
-   "total_discovered": 760,
-   "relevant_or_review": 647,
+   "total_discovered": 761,
+   "relevant_or_review": 648,
    "published": 448,
-   "new_this_run": 5
+   "new_this_run": 0
   },
   "hemodynamics-cardio": {
    "label": "Hemodynamics & cardiovascular critical care",
-   "total_discovered": 485,
-   "relevant_or_review": 444,
-   "published": 350,
-   "new_this_run": 4
+   "total_discovered": 490,
+   "relevant_or_review": 449,
+   "published": 352,
+   "new_this_run": 0
   },
   "neurocritical": {
    "label": "Neurocritical care",
-   "total_discovered": 231,
-   "relevant_or_review": 208,
+   "total_discovered": 232,
+   "relevant_or_review": 209,
    "published": 150,
-   "new_this_run": 1
+   "new_this_run": 0
   },
   "rrt-renal": {
    "label": "Renal replacement therapy & AKI",
-   "total_discovered": 451,
-   "relevant_or_review": 404,
+   "total_discovered": 452,
+   "relevant_or_review": 405,
    "published": 308,
-   "new_this_run": 4
+   "new_this_run": 0
   },
   "infections": {
    "label": "Critical care infections",
-   "total_discovered": 448,
-   "relevant_or_review": 394,
-   "published": 242,
-   "new_this_run": 2
+   "total_discovered": 452,
+   "relevant_or_review": 398,
+   "published": 244,
+   "new_this_run": 0
   },
   "toxicology": {
    "label": "Toxicology",
-   "total_discovered": 71,
-   "relevant_or_review": 64,
-   "published": 50,
+   "total_discovered": 72,
+   "relevant_or_review": 65,
+   "published": 51,
    "new_this_run": 0
   },
   "trauma-surgical": {
    "label": "Trauma & surgical critical care",
-   "total_discovered": 311,
-   "relevant_or_review": 303,
-   "published": 214,
+   "total_discovered": 322,
+   "relevant_or_review": 314,
+   "published": 222,
    "new_this_run": 1
   },
   "ecmo": {
    "label": "ECMO & extracorporeal support",
-   "total_discovered": 162,
-   "relevant_or_review": 137,
-   "published": 119,
+   "total_discovered": 166,
+   "relevant_or_review": 141,
+   "published": 122,
    "new_this_run": 0
   },
   "nutrition-metabolism": {
    "label": "Nutrition & metabolism",
-   "total_discovered": 150,
-   "relevant_or_review": 135,
+   "total_discovered": 153,
+   "relevant_or_review": 138,
    "published": 99,
    "new_this_run": 0
   },
   "sedation-delirium": {
    "label": "Sedation, analgesia & delirium",
-   "total_discovered": 390,
-   "relevant_or_review": 335,
-   "published": 266,
-   "new_this_run": 2
+   "total_discovered": 394,
+   "relevant_or_review": 339,
+   "published": 270,
+   "new_this_run": 0
   },
   "hematology-coag": {
    "label": "Hematology & coagulation",
-   "total_discovered": 360,
-   "relevant_or_review": 313,
-   "published": 160,
-   "new_this_run": 2
+   "total_discovered": 362,
+   "relevant_or_review": 315,
+   "published": 161,
+   "new_this_run": 0
   },
   "obstetric-critical-care": {
    "label": "Obstetric critical care",
-   "total_discovered": 50,
+   "total_discovered": 51,
    "relevant_or_review": 45,
    "published": 30,
-   "new_this_run": 0
+   "new_this_run": 1
   }
  },
  "strategy_watermarks": {
-  "general-critical-care:mesh": "2026-12-06",
-  "general-critical-care:keyword": "2026-12-06",
-  "general-critical-care:pubtype": "2026-12-06",
-  "ventilation-resp-failure:mesh": "2026-12-06",
-  "ventilation-resp-failure:keyword": "2026-12-06",
-  "ventilation-resp-failure:pubtype": "2026-12-06",
-  "ards:mesh": "2026-12-06",
-  "ards:keyword": "2026-12-06",
-  "ards:pubtype": "2026-12-06",
-  "sepsis:mesh": "2026-12-06",
-  "sepsis:keyword": "2026-12-06",
-  "sepsis:pubtype": "2026-12-06",
-  "hemodynamics-cardio:mesh": "2026-12-06",
-  "hemodynamics-cardio:keyword": "2026-12-06",
-  "hemodynamics-cardio:pubtype": "2026-12-06",
-  "neurocritical:mesh": "2026-12-06",
-  "neurocritical:keyword": "2026-12-06",
-  "neurocritical:pubtype": "2026-12-06",
-  "rrt-renal:mesh": "2026-12-06",
-  "rrt-renal:keyword": "2026-12-06",
-  "rrt-renal:pubtype": "2026-12-06",
-  "infections:mesh": "2026-12-06",
-  "infections:keyword": "2026-12-06",
-  "infections:pubtype": "2026-12-06",
-  "toxicology:mesh": "2026-12-06",
-  "toxicology:keyword": "2026-12-06",
-  "toxicology:pubtype": "2026-12-06",
-  "trauma-surgical:mesh": "2026-12-06",
-  "trauma-surgical:keyword": "2026-12-06",
-  "trauma-surgical:pubtype": "2026-12-06",
-  "ecmo:mesh": "2026-12-06",
-  "ecmo:keyword": "2026-12-06",
-  "ecmo:pubtype": "2026-12-06",
-  "nutrition-metabolism:mesh": "2026-12-06",
-  "nutrition-metabolism:keyword": "2026-12-06",
-  "nutrition-metabolism:pubtype": "2026-12-06",
-  "sedation-delirium:mesh": "2026-12-06",
-  "sedation-delirium:keyword": "2026-12-06",
-  "sedation-delirium:pubtype": "2026-12-06",
-  "hematology-coag:mesh": "2026-12-06",
-  "hematology-coag:keyword": "2026-12-06",
-  "hematology-coag:pubtype": "2026-12-06",
-  "obstetric-critical-care:mesh": "2026-12-06",
-  "obstetric-critical-care:keyword": "2026-12-06",
-  "obstetric-critical-care:pubtype": "2026-12-06",
-  "core-journals": "2026-12-06",
-  "general-journals-icu": "2026-12-06",
-  "epmc:general-critical-care:title": "2026-12-06",
-  "epmc:general-critical-care:mesh": "2026-12-06",
-  "epmc:ventilation-resp-failure:text": "2026-12-06",
-  "epmc:ventilation-resp-failure:mesh": "2026-12-06",
-  "epmc:ards:text": "2026-12-06",
-  "epmc:ards:mesh": "2026-12-06",
-  "epmc:sepsis:text": "2026-12-06",
-  "epmc:sepsis:mesh": "2026-12-06",
-  "epmc:hemodynamics-cardio:text": "2026-12-06",
-  "epmc:hemodynamics-cardio:mesh": "2026-12-06",
-  "epmc:neurocritical:text": "2026-12-06",
-  "epmc:neurocritical:mesh": "2026-12-06",
-  "epmc:rrt-renal:text": "2026-12-06",
-  "epmc:rrt-renal:mesh": "2026-12-06",
-  "epmc:infections:text": "2026-12-06",
-  "epmc:infections:mesh": "2026-12-06",
-  "epmc:toxicology:text": "2026-12-06",
-  "epmc:toxicology:mesh": "2026-12-06",
-  "epmc:trauma-surgical:text": "2026-12-06",
-  "epmc:trauma-surgical:mesh": "2026-12-06",
-  "epmc:ecmo:text": "2026-12-06",
-  "epmc:ecmo:mesh": "2026-12-06",
-  "epmc:nutrition-metabolism:text": "2026-12-06",
-  "epmc:nutrition-metabolism:mesh": "2026-12-06",
-  "epmc:sedation-delirium:text": "2026-12-06",
-  "epmc:sedation-delirium:mesh": "2026-12-06",
-  "epmc:hematology-coag:text": "2026-12-06",
-  "epmc:hematology-coag:mesh": "2026-12-06",
-  "epmc:obstetric-critical-care:text": "2026-12-06",
-  "epmc:obstetric-critical-care:mesh": "2026-12-06"
+  "general-critical-care:mesh": "2026-12-07",
+  "general-critical-care:keyword": "2026-12-07",
+  "general-critical-care:pubtype": "2026-12-07",
+  "ventilation-resp-failure:mesh": "2026-12-07",
+  "ventilation-resp-failure:keyword": "2026-12-07",
+  "ventilation-resp-failure:pubtype": "2026-12-07",
+  "ards:mesh": "2026-12-07",
+  "ards:keyword": "2026-12-07",
+  "ards:pubtype": "2026-12-07",
+  "sepsis:mesh": "2026-12-07",
+  "sepsis:keyword": "2026-12-07",
+  "sepsis:pubtype": "2026-12-07",
+  "hemodynamics-cardio:mesh": "2026-12-07",
+  "hemodynamics-cardio:keyword": "2026-12-07",
+  "hemodynamics-cardio:pubtype": "2026-12-07",
+  "neurocritical:mesh": "2026-12-07",
+  "neurocritical:keyword": "2026-12-07",
+  "neurocritical:pubtype": "2026-12-07",
+  "rrt-renal:mesh": "2026-12-07",
+  "rrt-renal:keyword": "2026-12-07",
+  "rrt-renal:pubtype": "2026-12-07",
+  "infections:mesh": "2026-12-07",
+  "infections:keyword": "2026-12-07",
+  "infections:pubtype": "2026-12-07",
+  "toxicology:mesh": "2026-12-07",
+  "toxicology:keyword": "2026-12-07",
+  "toxicology:pubtype": "2026-12-07",
+  "trauma-surgical:mesh": "2026-12-07",
+  "trauma-surgical:keyword": "2026-12-07",
+  "trauma-surgical:pubtype": "2026-12-07",
+  "ecmo:mesh": "2026-12-07",
+  "ecmo:keyword": "2026-12-07",
+  "ecmo:pubtype": "2026-12-07",
+  "nutrition-metabolism:mesh": "2026-12-07",
+  "nutrition-metabolism:keyword": "2026-12-07",
+  "nutrition-metabolism:pubtype": "2026-12-07",
+  "sedation-delirium:mesh": "2026-12-07",
+  "sedation-delirium:keyword": "2026-12-07",
+  "sedation-delirium:pubtype": "2026-12-07",
+  "hematology-coag:mesh": "2026-12-07",
+  "hematology-coag:keyword": "2026-12-07",
+  "hematology-coag:pubtype": "2026-12-07",
+  "obstetric-critical-care:mesh": "2026-12-07",
+  "obstetric-critical-care:keyword": "2026-12-07",
+  "obstetric-critical-care:pubtype": "2026-12-07",
+  "core-journals": "2026-12-07",
+  "general-journals-icu": "2026-12-07",
+  "epmc:general-critical-care:title": "2026-12-07",
+  "epmc:general-critical-care:mesh": "2026-12-07",
+  "epmc:ventilation-resp-failure:text": "2026-12-07",
+  "epmc:ventilation-resp-failure:mesh": "2026-12-07",
+  "epmc:ards:text": "2026-12-07",
+  "epmc:ards:mesh": "2026-12-07",
+  "epmc:sepsis:text": "2026-12-07",
+  "epmc:sepsis:mesh": "2026-12-07",
+  "epmc:hemodynamics-cardio:text": "2026-12-07",
+  "epmc:hemodynamics-cardio:mesh": "2026-12-07",
+  "epmc:neurocritical:text": "2026-12-07",
+  "epmc:neurocritical:mesh": "2026-12-07",
+  "epmc:rrt-renal:text": "2026-12-07",
+  "epmc:rrt-renal:mesh": "2026-12-07",
+  "epmc:infections:text": "2026-12-07",
+  "epmc:infections:mesh": "2026-12-07",
+  "epmc:toxicology:text": "2026-12-07",
+  "epmc:toxicology:mesh": "2026-12-07",
+  "epmc:trauma-surgical:text": "2026-12-07",
+  "epmc:trauma-surgical:mesh": "2026-12-07",
+  "epmc:ecmo:text": "2026-12-07",
+  "epmc:ecmo:mesh": "2026-12-07",
+  "epmc:nutrition-metabolism:text": "2026-12-07",
+  "epmc:nutrition-metabolism:mesh": "2026-12-07",
+  "epmc:sedation-delirium:text": "2026-12-07",
+  "epmc:sedation-delirium:mesh": "2026-12-07",
+  "epmc:hematology-coag:text": "2026-12-07",
+  "epmc:hematology-coag:mesh": "2026-12-07",
+  "epmc:obstetric-critical-care:text": "2026-12-07",
+  "epmc:obstetric-critical-care:mesh": "2026-12-07"
  },
  "recent_runs": [
-  {
-   "started_at": "2026-11-26T11:40:25+00:00",
-   "finished_at": "2026-11-26T11:55:50+00:00",
-   "ok": true,
-   "new_discovered": 154,
-   "retrieved": 153,
-   "rejected": 11,
-   "duplicates": 1,
-   "uncertain": 42,
-   "failed_requests": 0
-  },
   {
    "started_at": "2026-11-27T11:33:02+00:00",
    "finished_at": "2026-11-27T11:45:43+00:00",
@@ -485,6 +474,17 @@
    "rejected": 2,
    "duplicates": 0,
    "uncertain": 21,
+   "failed_requests": 0
+  },
+  {
+   "started_at": "2026-12-07T12:20:18+00:00",
+   "finished_at": "2026-12-07T12:41:29+00:00",
+   "ok": true,
+   "new_discovered": 34,
+   "retrieved": 34,
+   "rejected": 8,
+   "duplicates": 0,
+   "uncertain": 11,
    "failed_requests": 0
   }
  ]
