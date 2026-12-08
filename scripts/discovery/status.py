@@ -13,6 +13,68 @@ from . import strategies
 STALE_HOURS = 36
 
 
+
+def is_retryable_partial(status, now=None):
+    """Only a fresh, isolated transient secondary-index outage may pass CI.
+
+    Keep the discovery status degraded and its alerts visible. Never advance
+    the failed watermark or treat an incomplete search as a successful one.
+    A repeated failure, stale retrieval, primary-source failure, malformed
+    query, or reconciliation problem still fails CI.
+    """
+    now = now or dt.datetime.now(dt.timezone.utc)
+    try:
+        if status["operational_health"] != "degraded":
+            return False
+        if set(status["operational_problems"]) != {
+            "1 failed request(s) this run", "1 failed search strategy(ies)"
+        }:
+            return False
+        run = status["this_run"]
+        failures = status["failed_requests"]
+        if len(failures) != 1 or run["query_warnings"]:
+            return False
+        failed = failures[0]
+        sid = failed["strategy"]
+        primary = {q["id"] for q in strategies.pubmed_queries()}
+        secondary = {q["id"] for q in strategies.epmc_queries()}
+        expected = primary | secondary
+        if sid not in secondary or run["strategies_failed"] != [sid]:
+            return False
+        if run["strategies_ok"] != len(expected) - 1:
+            return False
+        error = failed["error"]
+        if not (error.startswith("www.ebi.ac.uk: TimeoutError:") or
+                error in {"www.ebi.ac.uk: HTTP 429", "www.ebi.ac.uk: HTTP 500",
+                          "www.ebi.ac.uk: HTTP 502", "www.ebi.ac.uk: HTTP 503",
+                          "www.ebi.ac.uk: HTTP 504"}):
+            return False
+        generated = dt.datetime.fromisoformat(status["generated_at"])
+        last_ok = dt.datetime.fromisoformat(status["last_successful_retrieval"])
+        if not (0 <= (now - generated).total_seconds() <= 7200 and
+                0 <= (now - last_ok).total_seconds() <= STALE_HOURS * 3600):
+            return False
+        recent = status["recent_runs"]
+        if not recent or recent[-1]["ok"] or recent[-1]["failed_requests"] != 1:
+            return False
+        day = dt.datetime.fromisoformat(recent[-1]["started_at"]).date()
+        marks = status["strategy_watermarks"]
+        if any(marks.get(k) != day.isoformat() for k in expected - {sid}):
+            return False
+        # Only a one-day gap is tolerated, and the old watermark must exist.
+        if (day - dt.date.fromisoformat(marks[sid])).days != 1:
+            return False
+        # An exhausted, unrecovered article or non-editorial discrepancy
+        # must never be hidden by the secondary-source exception.
+        if status["totals"]["pending_retry"] or status["reconciliation"] is None:
+            return False
+        if status["reconciliation"]["discrepancies"] != status["editorial_backlog_count"]:
+            return False
+        return True
+    except (KeyError, TypeError, ValueError, AttributeError, IndexError):
+        return False
+
+
 def build_status(engine, report, path):
     led, st, run = engine.ledger, engine.state, engine.run
     counts = led.counts()
