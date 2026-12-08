@@ -550,5 +550,19 @@
    "possible spotlight / cache key pmid:42950986"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-08T14:03:56+00:00",
+  "kind": "correction_or_update",
+  "content_id": "ev_ebe73883ef30",
+  "title": "Reducing hospital-provided plastic water bottle use in an intensive care unit: Environmental, economical, and behavioural outcomes of a sustainability initiative.",
+  "pmid": "42879999",
+  "doi": "10.1016/j.aucc.2026.101696",
+  "detail": "correction",
+  "derived_content": [
+   "displayed in: categories/respiratory",
+   "possible spotlight / cache key pmid:42879999"
+  ],
+  "notified": false
  }
 ]
