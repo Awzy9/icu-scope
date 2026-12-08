@@ -357,5 +357,62 @@ class TestEndToEndTracking(Base):
         self.assertEqual(publish.safety_check(out, ev.ledger) and [f for f in publish.safety_check(out, ev.ledger) if f["severity"] == "critical"], [])
 
 
+
+class TestPartialDiscoveryHealth(unittest.TestCase):
+    def setUp(self):
+        from discovery import strategies
+        self.now = dt.datetime(2026, 12, 8, 14, 11, tzinfo=dt.timezone.utc)
+        sid = "epmc:ards:text"
+        ids = {q["id"] for q in strategies.pubmed_queries() + strategies.epmc_queries()}
+        self.st = {
+            "generated_at": "2026-12-08T14:10:31+00:00",
+            "last_successful_retrieval": "2026-12-07T12:41:29+00:00",
+            "operational_health": "degraded",
+            "operational_problems": ["1 failed request(s) this run", "1 failed search strategy(ies)"],
+            "this_run": {"strategies_ok": len(ids) - 1, "strategies_failed": [sid], "query_warnings": []},
+            "failed_requests": [{"strategy": sid, "error": "www.ebi.ac.uk: TimeoutError: The read operation timed out"}],
+            "recent_runs": [{"started_at": "2026-12-08T13:46:36+00:00", "ok": False, "failed_requests": 1}],
+            "strategy_watermarks": {k: "2026-12-08" for k in ids},
+            "totals": {"pending_retry": 0},
+            "reconciliation": {"discrepancies": 1153},
+            "editorial_backlog_count": 1153,
+        }
+        self.st["strategy_watermarks"][sid] = "2026-12-07"
+
+    def test_isolated_secondary_timeout_is_retryable(self):
+        self.assertTrue(dstatus.is_retryable_partial(self.st, self.now))
+        self.assertEqual(self.st["operational_health"], "degraded")
+        self.assertEqual(self.st["strategy_watermarks"]["epmc:ards:text"], "2026-12-07")
+
+    def test_persistent_failure_and_stale_status_fail(self):
+        self.st["strategy_watermarks"]["epmc:ards:text"] = "2026-12-06"
+        self.assertFalse(dstatus.is_retryable_partial(self.st, self.now))
+        self.st["strategy_watermarks"]["epmc:ards:text"] = "2026-12-07"
+        self.assertFalse(dstatus.is_retryable_partial(self.st, self.now + dt.timedelta(hours=3)))
+        self.st["last_successful_retrieval"] = "2026-12-06T12:00:00+00:00"
+        self.assertFalse(dstatus.is_retryable_partial(self.st, self.now))
+
+    def test_primary_failure_or_incomplete_retrieval_cannot_pass(self):
+        self.st["failed_requests"][0]["error"] = "Europe PMC reported 100 but returned 50"
+        self.assertFalse(dstatus.is_retryable_partial(self.st, self.now))
+        self.st["failed_requests"][0]["strategy"] = "ards:keyword"
+        self.st["this_run"]["strategies_failed"] = ["ards:keyword"]
+        self.st["failed_requests"][0]["error"] = "www.ebi.ac.uk: TimeoutError: timed out"
+        self.assertFalse(dstatus.is_retryable_partial(self.st, self.now))
+
+    def test_other_operational_failures_cannot_pass(self):
+        for key, value in [
+            ("operational_problems", self.st["operational_problems"] + ["1 operational reconciliation discrepancies"]),
+            ("reconciliation", {"discrepancies": 1154}),
+            ("totals", {"pending_retry": 1}),
+            ("this_run", {**self.st["this_run"], "query_warnings": ["malformed"]}),
+            ("strategy_watermarks", {}),
+            ("failed_requests", []),
+        ]:
+            with self.subTest(key=key):
+                modified = {**self.st, key: value}
+                self.assertFalse(dstatus.is_retryable_partial(modified, self.now))
+
+
 if __name__ == "__main__":
     unittest.main()
