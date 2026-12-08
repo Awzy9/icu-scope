@@ -101,7 +101,9 @@ def cmd_status(a):
     if st.get("editorial_backlog_count", 0):
         print(f"::warning::{st['editorial_backlog_count']} articles await editorial verification; the successful refresh is not blocked.")
     if a.fail_on_operational and st.get("operational_health") != "healthy":
-        return 1  # fail closed on missing or stale-format status
+        if not dstatus.is_retryable_partial(st):
+            return 1  # fail closed on persistent, primary-source or unknown failures
+        print("::warning::Isolated transient Europe PMC failure; validated feed published. The failed search remains degraded and its unchanged checkpoint will be retried on the next refresh.")
     return 1 if (a.fail_on_degraded and st["health"] != "healthy") else 0
 
 
