@@ -564,5 +564,76 @@
    "possible spotlight / cache key pmid:42879999"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-09T15:49:10+00:00",
+  "kind": "approved_content_changed",
+  "content_id": "ev_374a101cc4d0",
+  "title": "Risk Factors for Adverse Outcomes in Sepsis",
+  "pmid": "",
+  "doi": "",
+  "detail": "Source text/title/DOI changed; approved version retained pending review",
+  "derived_content": [
+   "AI summary / appraisal (data/ai_cache.json)"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-09T15:49:40+00:00",
+  "kind": "correction_or_update",
+  "content_id": "ev_fe51b8e63a1d",
+  "title": "Diagnosis: the forgotten ICU procedure.",
+  "pmid": "42955322",
+  "doi": "10.1007/s00134-026-08609-w",
+  "detail": "correction",
+  "derived_content": [
+   "displayed in: categories/general-critical-care",
+   "possible spotlight / cache key pmid:42955322"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-09T15:50:29+00:00",
+  "kind": "source_metadata_changed",
+  "content_id": "ev_42236b580a9e",
+  "title": "EXPRESS: Comparing hypertonic saline and mannitol for management of elevated intracranial pressure in adults: A PRISMA-compliant systematic review and meta-analysis.",
+  "pmid": "42978144",
+  "doi": "10.1177/10815589261507067",
+  "detail": "Title/DOI changed at source",
+  "derived_content": [
+   "displayed in: categories/cardiovascular",
+   "displayed in: categories/neurology",
+   "possible spotlight / cache key pmid:42978144"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-09T15:50:32+00:00",
+  "kind": "correction_or_update",
+  "content_id": "ev_7b559d3b0f78",
+  "title": "Psychometric evaluation of the Palliative Nursing Care Quality Scale (PNCQS) among ICU and oncology nurses in Iran.",
+  "pmid": "42981359",
+  "doi": "10.1371/journal.pone.0361384",
+  "detail": "correction",
+  "derived_content": [
+   "displayed in: categories/general-critical-care",
+   "possible spotlight / cache key pmid:42981359"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-09T15:51:00+00:00",
+  "kind": "correction_or_update",
+  "content_id": "ev_36191968295a",
+  "title": "Compliance with the 2021 surviving sepsis campaign Hour-1 Bundle and impact on patient outcomes in a resource-limited setting: A quality improvement initiative in a referral hospital in Rwanda.",
+  "pmid": "42986805",
+  "doi": "10.1371/journal.pgph.0005091",
+  "detail": "correction",
+  "derived_content": [
+   "displayed in: categories/cardiovascular",
+   "displayed in: categories/infectious-sepsis",
+   "possible spotlight / cache key pmid:42986805"
+  ],
+  "notified": false
  }
 ]
