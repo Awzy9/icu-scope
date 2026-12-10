@@ -635,5 +635,30 @@
    "possible spotlight / cache key pmid:42986805"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-10T17:35:19+00:00",
+  "kind": "approved_content_changed",
+  "content_id": "ev_ef41fa52d436",
+  "title": "Mechanical Insufflation-Exsufflation in Critically Ill Patients",
+  "pmid": "",
+  "doi": "",
+  "detail": "Source text/title/DOI changed; approved version retained pending review",
+  "derived_content": [],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-10T17:36:20+00:00",
+  "kind": "source_metadata_changed",
+  "content_id": "ev_c731cffb1a87",
+  "title": "Efficacy and Safety of Ulinastatin in the Treatment of Patients with Sepsis: The ADJUST Trial.",
+  "pmid": "42994751",
+  "doi": "10.1016/j.chest.2026.10.033",
+  "detail": "Title/DOI changed at source",
+  "derived_content": [
+   "displayed in: categories/infectious-sepsis",
+   "possible spotlight / cache key pmid:42994751"
+  ],
+  "notified": false
  }
 ]
