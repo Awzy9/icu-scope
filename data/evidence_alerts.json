@@ -660,5 +660,31 @@
    "possible spotlight / cache key pmid:42994751"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-11T18:54:56+00:00",
+  "kind": "registry_status_changed",
+  "content_id": "ev_4f0e43d48f1e",
+  "title": "Comparative Efficacy and Safety of Propofol-Ketamine Combination Versus Propofol Monotherapy in Geriatric Patients Under Invasive Ventilation",
+  "pmid": "",
+  "doi": "",
+  "detail": "ACTIVE_NOT_RECRUITING -> COMPLETED",
+  "derived_content": [
+   "displayed in: trials"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-11T18:55:31+00:00",
+  "kind": "verification_failed",
+  "content_id": "ev_91014af363a3",
+  "title": "Digital Early Warning System for Acute Lung Injury in Liver Surgery",
+  "pmid": "",
+  "doi": "",
+  "detail": "NCT07070362 exists; title similarity 0.75",
+  "derived_content": [
+   "displayed in: trials"
+  ],
+  "notified": false
  }
 ]

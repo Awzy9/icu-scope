@@ -1,33 +1,28 @@
 {
  "command": "fetch",
- "finished_at": "2026-12-10T17:42:49+00:00",
- "duration_s": 985.9,
- "http_requests": 751,
- "http_retries": 36,
- "source_errors": [
-  {
-   "host": "www.ebi.ac.uk",
-   "reason": "TimeoutError: The read operation timed out"
-  }
- ],
+ "finished_at": "2026-12-11T19:01:52+00:00",
+ "duration_s": 702.5,
+ "http_requests": 715,
+ "http_retries": 4,
+ "source_errors": [],
  "stats": {
+  "records_created": 95,
+  "auto_published": 64,
+  "pending_review": 32,
+  "failed_verification": 2,
   "alerts": 2,
-  "records_created": 120,
-  "auto_published": 80,
-  "pending_review": 38,
-  "failed_verification": 5,
-  "held_back": 1939,
-  "study_type_harmonized": 44,
-  "ai_auto_validated": 252,
+  "held_back": 1978,
+  "study_type_harmonized": 54,
+  "ai_auto_validated": 253,
   "ai_failed_validation": 53
  },
  "states": {
-  "unverified": 24,
-  "pending_review": 1628,
+  "unverified": 23,
+  "pending_review": 1660,
   "verified": 0,
-  "published": 3782,
+  "published": 3845,
   "updated": 8,
-  "under_investigation": 3,
+  "under_investigation": 4,
   "retracted": 0,
   "archived": 2
  }
