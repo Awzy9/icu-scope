@@ -1,4 +1,16 @@
 {
+  "pmid:43172269": {
+    "key_stats": "",
+    "summary": "An 83‑year‑old man with ICU‑acquired weakness underwent 78 sessions of overground wearable exoskeleton gait training, replacing 30 minutes of daily PT. His six‑minute walk distance improved from 80 m to 145 m, Timed Up and Go from 56 s to 34 s, and gait speed increased from 0.29 m/s to 0.52 m/s. No serious device‑related adverse events were reported.",
+    "significance": "This case demonstrates that intensive exoskeleton‑assisted gait training can be safely delivered to older ICU patients and may preferentially enhance walking endurance and functional mobility rather than balance. It highlights a potential rehabilitation strategy for ICU‑acquired weakness in the elderly.",
+    "rounds_takeaway": "Consider incorporating wearable exoskeleton gait training for older ICU‑AW patients to improve walking endurance and mobility."
+  },
+  "pmid:43166820": {
+    "key_stats": "",
+    "summary": "Eleven neurologically intact participants underwent median‑nerve SSEPs before and during propofol anesthesia. While the early N20 component remained detectable and unchanged, the later N70 component was suppressed in 10 of 11 subjects and markedly attenuated in the remaining one.",
+    "significance": "These results highlight that propofol anesthesia can selectively suppress middle‑latency SSEP components, potentially confounding their use in post‑cardiac arrest prognostication.",
+    "rounds_takeaway": "When patients are under propofol, rely on the N20 response for SSEP‑based prognostication, as N70 may be suppressed."
+  },
   "pmid:43150542": {
     "key_stats": "",
     "summary": "A 22‑year‑old man received 6 mg of epinephrine intravenously by mistake during rhinoplasty. He developed cardiogenic shock with global biventricular dysfunction, but after supportive care his left ventricle fully recovered and the right ventricle improved, with discharge on day 6.",
@@ -28,18 +40,6 @@
     "summary": "The authors discuss refractory septic shock, noting that beyond a mean arterial pressure of about 60‑65 mmHg, tissue perfusion appears independent of arterial pressure. They propose that increasing MAP may incur higher norepinephrine costs and suggest evaluating MAP targets using repeated markers like capillary refill time and lactate rather than single values.",
     "significance": "This highlights that very high MAP targets may not improve tissue perfusion and could increase vasopressor burden, underscoring the need for individualized MAP goals in refractory septic shock.",
     "rounds_takeaway": ""
-  },
-  "pmid:43044167": {
-    "key_stats": "",
-    "summary": "This narrative review discusses how respiratory support interventions alter cardiovascular physiology in patients with acute cardiac critical illness. It proposes a framework based on three haemodynamic phenotypes—left‑ventricular congestion, low‑output cardiogenic shock, and right‑ventricular pressure overload—to guide assessment and management. The review emphasizes that respiratory support should be viewed as both a respiratory and cardiovascular intervention.",
-    "significance": "Understanding the cardiovascular effects of respiratory support can help clinicians anticipate and mitigate potential haemodynamic complications in cardiac patients, improving overall management and outcomes.",
-    "rounds_takeaway": "When initiating respiratory support, routinely reassess cardiovascular status to balance respiratory benefit and haemodynamic impact."
-  },
-  "pmid:43044726": {
-    "key_stats": "",
-    "summary": "A prehospital score, MIRA‑29, was derived from 1,099 adult out‑of‑hospital cardiac arrest patients and externally validated in 82,696 cases. The model uses four simple clinical variables and achieved high accuracy (0.88) and specificity for poor neurological outcome (0.99).",
-    "significance": "The score offers clinicians a rapid, data‑driven tool to identify patients with a very low likelihood of meaningful neurological recovery, potentially informing early triage and resource allocation decisions.",
-    "rounds_takeaway": "Use the MIRA‑29 score in the prehospital setting to flag patients unlikely to achieve good neurological outcome."
   },
   "pmid:43025806": {
     "key_stats": "",

@@ -1,8 +1,8 @@
 {
-  "pmid": "42438140",
-  "title": "Nutrition and Exercise in Critical Illness (NEXIS) trial: randomized trial of combined in-bed cycling and intravenous amino acid plus usual care.",
-  "journal": "American journal of respiratory and critical care medicine",
-  "url": "https://pubmed.ncbi.nlm.nih.gov/42438140/",
+  "pmid": "42878628",
+  "title": "Weaning Strategies for High-Flow Nasal Cannula in Critically Ill Adults: A Randomized Clinical Trial.",
+  "journal": "Critical care medicine",
+  "url": "https://pubmed.ncbi.nlm.nih.gov/42878628/",
   "pubdate": "2026 Dec 1",
   "study_type": "Randomized Controlled Trial",
   "why_selected": "Selected from this week's highest-ranked ICU evidence. It is a Randomized Controlled Trial, prioritized by evidence level and citation impact.",
@@ -11,8 +11,8 @@
     "Which ICU patients are most likely to benefit from these findings, and who may not?",
     "Would these results change current bedside practice or require further validation?"
   ],
-  "week": "2026-12-05",
-  "generated_at": "2026-12-05T11:27:18+00:00",
+  "week": "2026-12-12",
+  "generated_at": "2026-12-12T17:45:49+00:00",
   "previous_pmids": [
     "42765454",
     "42565658",
@@ -23,6 +23,7 @@
     "42980831",
     "42970124",
     "43058869",
-    "43074020"
+    "43074020",
+    "42438140"
   ]
 }

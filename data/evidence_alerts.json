@@ -686,5 +686,33 @@
    "displayed in: trials"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-12T17:44:40+00:00",
+  "kind": "source_metadata_changed",
+  "content_id": "ev_73cc04b67372",
+  "title": "ICU Admission and Mortality in Thyroid Storm and Impending Thyroid Storm: A 15-Year Cohort Study.",
+  "pmid": "43072517",
+  "doi": "10.1016/j.eprac.2026.11.009",
+  "detail": "Title/DOI changed at source",
+  "derived_content": [
+   "displayed in: categories/respiratory",
+   "possible spotlight / cache key pmid:43072517"
+  ],
+  "notified": false
+ },
+ {
+  "ts": "2026-12-12T17:44:44+00:00",
+  "kind": "source_metadata_changed",
+  "content_id": "ev_9f44dddf1b74",
+  "title": "A Comparative Usability Study of Three AI Interpretation Tools in Simulated ICU Family Meetings.",
+  "pmid": "43072745",
+  "doi": "10.1055/a-3008-8015",
+  "detail": "Title/DOI changed at source",
+  "derived_content": [
+   "displayed in: categories/respiratory",
+   "possible spotlight / cache key pmid:43072745"
+  ],
+  "notified": false
  }
 ]
