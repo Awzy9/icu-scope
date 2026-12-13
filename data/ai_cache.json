@@ -17,6 +17,18 @@
     "significance": "This case shows that iatrogenic epinephrine overdose can cause acute, potentially reversible biventricular myocardial dysfunction, highlighting the need for vigilance and prompt supportive management.",
     "rounds_takeaway": "If epinephrine is inadvertently given IV, discontinue it immediately and provide supportive care to promote ventricular recovery."
   },
+  "pmid:43150470": {
+    "key_stats": "",
+    "summary": "A 61‑year‑old man undergoing ERCP developed a sudden drop in end‑tidal CO2 that preceded cardiac arrest. Imaging after resuscitation showed portal venous gas, suggesting venous air embolism. The patient was successfully resuscitated and discharged neurologically intact.",
+    "significance": "This case highlights that an abrupt EtCO2 decline during ERCP can be an early, non‑specific warning of venous air embolism, a potentially fatal complication that is otherwise hard to detect in real time.",
+    "rounds_takeaway": "If an unexpected EtCO2 drop occurs during ERCP, stop the procedure immediately and initiate resuscitation for possible venous air embolism."
+  },
+  "pmid:43130514": {
+    "key_stats": "",
+    "summary": "A 61‑year‑old man with amlodipine overdose developed profound vasoplegia and was treated with high‑dose vasopressors, hyperinsulinemia‑euglycemia therapy, and angiotensin II. Angiotensin II administration allowed down‑titration of the other vasopressors and hyperinsulinemia therapy.",
+    "significance": "This single case indicates that angiotensin II may rapidly improve hemodynamics in calcium‑channel blocker overdose and reduce reliance on more invasive or prolonged therapies.",
+    "rounds_takeaway": "Consider adding angiotensin II to the vasopressor regimen in patients with calcium‑channel blocker overdose when refractory vasoplegia persists despite standard therapy."
+  },
   "pmid:42977378": {
     "key_stats": "",
     "summary": "This article reviews ICU management of hemodynamically significant pulmonary embolism. It highlights that patients with right‑ventricular failure, hemodynamic instability, or cardiac arrest require advanced monitoring and intervention. Key points include rapid diagnosis, risk stratification, timely reperfusion, and tailored hemodynamic and respiratory support.",

@@ -4,7 +4,7 @@
     <title>ICU Scope</title>
     <link>https://awzy9.github.io/icu-scope/</link>
     <description>Daily-updated ICU/critical-care literature and FOAMed, organized by organ system.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 17:51:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 17:06:50 +0000</lastBuildDate>
     <item>
       <title>Consent for intensive care research involving adults who lack decision-making capacity: A jurisdictional analysis of Australia's fragmented framework.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43068288/</link>
@@ -132,11 +132,53 @@
       <description>Despite the growing importance of continuous kidney replacement therapy in critical care, no universal standards for clinician competence or education exist, resulting in inconsistent multidisciplinary practice and compromised patient outcomes. Clear, evidence-based educational strategies for continuous kidney replacement therapy are urgently needed. An expert panel in critical care and nephrology convened to create guidance for continuous kidney replacement therapy education. The group proposed</description>
     </item>
     <item>
+      <title>EMCrit 440 – Compartment Syndrome</title>
+      <link>https://emcrit.org/emcrit/compartment-syndrome/</link>
+      <guid isPermaLink="false">https://emcrit.org/emcrit/compartment-syndrome/</guid>
+      <category>EMCrit</category>
+      <description>Compartment syndrome is missed when it is subtle: the found-down patient, the exertional case, the open fracture, the intubated patient. I cover which exam findings work, how to measure pressures with an art line setup and a 20 G needle, the delta of 30, and what to do when no surgeon is nearby. EMCrit Project by Scott Weingart, MD FCCM .</description>
+    </item>
+    <item>
+      <title>PHarmacist Avoidance or Reductions in Medical Costs in CRITically Ill Adults Receiving Pharmacologic Analgesic INterventions: PHARM-CRIT PAIN.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179200/</link>
+      <guid isPermaLink="false">pmid:43179200</guid>
+      <category>This Week</category>
+      <description>Pain management is an integral component of patient care in the inpatient setting. While pain and opioid stewardship efforts are well described in the literature, limited data exists specific to the critical care setting. A multicenter, prospective, observational study of ICU pharmacist recommendations and accepted interventions was performed at U.S. hospitals from August 2018 through January 2019. Pain-related and non-pain-related interventions performed by ICU pharmacists were compared based o</description>
+    </item>
+    <item>
+      <title>Time-Dependent Kinetics and Saturation Dynamics of Interleukin-6 Clearance during Combined HA380 Hemoadsorption and Continuous Renal Replacement Therapy in Sepsis-Associated Acute Kidney Injury.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179586/</link>
+      <guid isPermaLink="false">pmid:43179586</guid>
+      <category>This Week</category>
+      <description>The HA380 hemoadsorption cartridge is increasingly used in septic patients receiving continuous renal replacement therapy (CRRT) for cytokine removal. However, its adsorption kinetics and saturation threshold in clinical settings remain unclear. We conducted a prospective observational study in the intensive care unit of the First Affiliated Hospital of Harbin Medical University from July 2023 to July 2024. Thirty patients with sepsis-associated acute kidney injury (SA-AKI) who required CRRT wer</description>
+    </item>
+    <item>
+      <title>Effectiveness of implementing formal enteral nutrition protocols on clinical outcomes in critically ill patients: systematic review.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179818/</link>
+      <guid isPermaLink="false">pmid:43179818</guid>
+      <category>This Week</category>
+      <description>To determine the effectiveness of implementing formal enteral nutrition (EN) protocols on clinical outcomes in critically ill adult patients admitted to intensive care units. A systematic literature review was conducted according to the JBI methodology and following the recommendations of Preferred Reporting Items for Systematic Reviews and Meta-Analyses. The databases used for the search were PubMed, Embase, CINAHL Complete (EBSCO), and Scientific Open Access Repositories of Portugal, with no r</description>
+    </item>
+    <item>
       <title>The impact of augmented renal clearance on antibiotic dosing in critical care medicine: a narrative review.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43177859/</link>
       <guid isPermaLink="false">pmid:43177859</guid>
       <category>This Week</category>
       <description>Augmented renal clearance (ARC) is increasingly recognized in critically ill patients, particularly in younger, male patients and in clinical scenarios such as neurotrauma, burns and febrile neutropenia. It is characterized by enhanced glomerular filtration and increased tubular secretion, leading to accelerated renal elimination of circulating solutes and drugs. The clinical relevance of ARC is evident for antibiotics. It may result in subtherapeutic plasma concentrations, raising the risk of t</description>
+    </item>
+    <item>
+      <title>Comparative evaluation of severity scores for predicting pneumonia-specific ICU admission and mortality in community-acquired pneumonia: insights from the PROGRESS study.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43180472/</link>
+      <guid isPermaLink="false">pmid:43180472</guid>
+      <category>This Week</category>
+      <description>Community-acquired pneumonia (CAP) necessitates precise risk stratification, particularly for identifying patients who may require Intensive Care Unit (ICU) admission or face increased mortality risk. While numerous severity scores exist, their comparative value in guiding decisions about intensified therapy or monitoring remains unclear. This study comprehensively evaluates several established clinical risk scores, comparing their predictive performance for a composite endpoint of pneumonia-spe</description>
+    </item>
+    <item>
+      <title>The Updated Sequential Organ Failure Assessment-2 Score for Intensive Care Unit Mortality in Acute Pancreatitis: A Two-Cohort US Validation Study.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43179709/</link>
+      <guid isPermaLink="false">pmid:43179709</guid>
+      <category>This Week</category>
+      <description>Acute pancreatitis complicated by organ failure carries high intensive care unit (ICU) mortality. The Sequential Organ Failure Assessment-2 (SOFA-2) score incorporates contemporary organ-support thresholds but has not been evaluated for predicting ICU mortality in acute pancreatitis. We assessed the prognostic performance of SOFA-2 and compared it with the Bedside Index of Severity in Acute Pancreatitis (BISAP), Acute Physiology and Chronic Health Evaluation II (APACHE) II/IVa, and Ranson scores</description>
     </item>
     <item>
       <title>Respiratory Mechanics in Acute Hypoxemic Respiratory Failure: A Quality Improvement- Based Registry</title>
@@ -382,48 +424,6 @@
       <guid isPermaLink="false">pmid:43164612</guid>
       <category>This Week</category>
       <description>Propofol and midazolam are common sedatives in sepsis management, yet their association with clinical outcomes remains controversial.. To compare 30-day mortality among patients with sepsis undergoing invasive mechanical ventilation (IMV) who received no sedative, propofol alone, midazolam alone, or both agents. Patients with sepsis who received IMV were identified in the Medical Information Mart for Intensive Care-IV (MIMIC-IV) database. Using survival curves, Cox proportional hazards models, s</description>
-    </item>
-    <item>
-      <title>ICU Management of the Ictal-Interictal Continuum.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43165080/</link>
-      <guid isPermaLink="false">pmid:43165080</guid>
-      <category>This Week</category>
-      <description>The ictal-interictal continuum (IIC) encompasses electroencephalographic (EEG) patterns that fall short of electrographic seizure criteria but may reflect ictal physiology. We review evidence informing seizure risk, symptomatic significance, neuronal injury, and treatment. Higher-risk EEG features predict seizures, and selected rhythmic and periodic patterns are associated with physiological stress. Greater seizure burden is independently associated with worse outcomes, and a similar association</description>
-    </item>
-    <item>
-      <title>Association Between Carotid Blood Flow Changes and Postoperative Delirium in Elderly Patients Undergoing Total Knee Arthroplasty: A Prospective Observational Study.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43166674/</link>
-      <guid isPermaLink="false">pmid:43166674</guid>
-      <category>This Week</category>
-      <description>To examine the relationship between carotid hemodynamic changes during the perioperative period and the occurrence of postoperative delirium (POD) in patients undergoing unilateral total knee arthroplasty. This prospective single-centre observational study enrolled 245 elective patients (February to September 2025), excluding those with preoperative cognitive impairment as determined by the Mini-Mental State Examination (MMSE). Noninvasive carotid hemodynamic parameters (corrected mean blood flo</description>
-    </item>
-    <item>
-      <title>Association between Continuous Kidney Replacement Therapy Intensity and Mortality in Critically Ill Patients: A Retrospective Cohort Study from the MIMIC-IV Database.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43160267/</link>
-      <guid isPermaLink="false">pmid:43160267</guid>
-      <category>This Week</category>
-      <description>Continuous kidney replacement therapy (CKRT) serves as the preferred extracorporeal kidney support therapy for critically ill patients with hemodynamic instability. Although Kidney Disease: Improving Global Outcomes (KDIGO) recommends a delivered CKRT dose of 20-25 mL/kg/h, its effect on mortality remains unclear. This study aimed to evaluate the association between CKRT intensity and mortality. We conducted a retrospective analysis on 2,265 patients from the Medical Information Mart for Intensi</description>
-    </item>
-    <item>
-      <title>Hantavirus infection in pregnancy.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43164364/</link>
-      <guid isPermaLink="false">pmid:43164364</guid>
-      <category>This Week</category>
-      <description>Hantavirus infection during pregnancy is exceptionally rare but potentially life-threatening, and its presentation overlaps closely with common obstetric emergencies. Viruses of the genus Orthohantavirus, transmitted to humans by rodents, cause hemorrhagic fever with renal syndrome (HFRS) and hantavirus pulmonary syndrome (HPS). This narrative review examines the epidemiology, pathophysiology, diagnosis, management, and maternal, fetal, and neonatal outcomes of hantavirus infection in pregnancy.</description>
-    </item>
-    <item>
-      <title>Early Glycemic Control Patterns and 28-Day Mortality Risk in ICU Patients with Acute Pancreatitis: A 48-Hour Landmark Cohort Study Based on MIMIC-IV.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43165878/</link>
-      <guid isPermaLink="false">pmid:43165878</guid>
-      <category>This Week</category>
-      <description>Continuous glucose monitoring-derived metrics, particularly time in range (TIR), demonstrate prognostic value in diabetes but need validation in intensive care unit (ICU) patients with acute pancreatitis (AP). We aimed to investigate the association between early glycemic control patterns and 28-day mortality risk in patients with AP. We constructed a 48-h landmark cohort using MIMIC-IV. Cox regression assessed estimated TIR 70-139 mg/dL, TIR 140-180 mg/dL, time below range (TBR) &lt;70 mg/dL, time</description>
-    </item>
-    <item>
-      <title>Thiamine as adjunct therapy in diabetic ketoacidosis (DKAT): a double-blind, randomized, placebo-controlled trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43167898/</link>
-      <guid isPermaLink="false">pmid:43167898</guid>
-      <category>This Week</category>
-      <description>Diabetic Ketoacidosis (DKA) is a life-threatening condition with a substantial healthcare burden exceeding $6B annually in the United States alone. Thiamine (vitamin B1), a cofactor for pyruvate dehydrogenase (PDH), is essential for aerobic respiration and glucose metabolism. Prior studies have shown that patients in DKA frequently have thiamine deficiency as well as reduced PDH activity. The objective of this study was to assess if intravenous thiamine administration would lead to improved care</description>
     </item>
   </channel>
 </rss>
