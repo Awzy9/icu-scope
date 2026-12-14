@@ -714,5 +714,19 @@
    "possible spotlight / cache key pmid:43072745"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-14T18:20:59+00:00",
+  "kind": "verification_failed",
+  "content_id": "ev_49ad51a571e9",
+  "title": "Utilities of Sodium-Glucose Cotransporter-2 Inhibitor in the Intensive Care Units.",
+  "pmid": "42879328",
+  "doi": "10.1159/crm/abtag018",
+  "detail": "PMID 42879328 not found in PubMed",
+  "derived_content": [
+   "displayed in: categories/renal",
+   "possible spotlight / cache key pmid:42879328"
+  ],
+  "notified": false
  }
 ]
