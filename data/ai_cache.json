@@ -11,6 +11,12 @@
     "significance": "These results highlight that propofol anesthesia can selectively suppress middle‑latency SSEP components, potentially confounding their use in post‑cardiac arrest prognostication.",
     "rounds_takeaway": "When patients are under propofol, rely on the N20 response for SSEP‑based prognostication, as N70 may be suppressed."
   },
+  "pmid:43158139": {
+    "key_stats": "",
+    "summary": "A cardiothoracic surgery rapid response team was implemented and activated 551 times between September 2020 and January 2025. Most activations were for in‑hospital cardiac arrest and involved extracorporeal membrane oxygenation. Median time from alert to ECMO flow initiation was 27 minutes, trending faster over the study period.",
+    "significance": "The study shows that a dedicated cardiothoracic surgical team can be mobilized quickly for critical events, potentially shortening time to life‑saving interventions such as ECMO.",
+    "rounds_takeaway": "Activate a cardiothoracic surgery rapid response team for in‑hospital cardiac arrest to expedite ECMO initiation."
+  },
   "pmid:43155842": {
     "key_stats": "",
     "summary": "This review proposes a lung‑brain‑heart axis model for post‑cardiac arrest syndrome, highlighting autonomic dysfunction as a central driver of multi‑organ injury. It integrates clinical and experimental evidence and suggests that autonomic interventions could modulate injury across the lung, brain, and heart. The authors also discuss genetic factors and propose monitoring and targeted interventions for precision medicine.",
@@ -51,12 +57,6 @@
     "key_stats": "",
     "summary": "This review summarizes hemodynamic and ventilatory physiology for early-career intensivists, integrating recent trials and expert consensus. It explains how macro- and microcirculatory interactions, fluid responsiveness, vasopressor use, and mechanical ventilation principles inform bedside decisions. The article also discusses emerging topics such as patient self-inflicted lung injury and the role of pulmonary artery catheters.",
     "significance": "Understanding these physiological principles helps clinicians tailor interventions to individual patients and avoid pitfalls of monitoring. It supports a physiology-guided approach that may improve patient outcomes.",
-    "rounds_takeaway": ""
-  },
-  "pmid:43057195": {
-    "key_stats": "",
-    "summary": "The authors discuss refractory septic shock, noting that beyond a mean arterial pressure of about 60‑65 mmHg, tissue perfusion appears independent of arterial pressure. They propose that increasing MAP may incur higher norepinephrine costs and suggest evaluating MAP targets using repeated markers like capillary refill time and lactate rather than single values.",
-    "significance": "This highlights that very high MAP targets may not improve tissue perfusion and could increase vasopressor burden, underscoring the need for individualized MAP goals in refractory septic shock.",
     "rounds_takeaway": ""
   },
   "pmid:43025806": {
