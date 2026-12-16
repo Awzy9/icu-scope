@@ -728,5 +728,19 @@
    "possible spotlight / cache key pmid:42879328"
   ],
   "notified": false
+ },
+ {
+  "ts": "2026-12-16T13:56:34+00:00",
+  "kind": "source_metadata_changed",
+  "content_id": "ev_1e2748439e97",
+  "title": "Association of Preoperative Sodium-Glucose Cotransporter-2 Inhibitor Use with Postoperative Acute Kidney Injury and Recovery Outcomes Following Major Gastrointestinal Surgery.",
+  "pmid": "43057670",
+  "doi": "10.1016/j.gassur.2026.102680",
+  "detail": "Title/DOI changed at source",
+  "derived_content": [
+   "displayed in: categories/renal",
+   "possible spotlight / cache key pmid:43057670"
+  ],
+  "notified": false
  }
 ]
