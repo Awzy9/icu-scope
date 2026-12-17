@@ -1,13 +1,15 @@
 name: Update ICU literature feed
 
+# Manual only. Routine research collection now happens once a week in the ICU Knowledge Map repository
+# (native-evidence-refresh.yml, Friday 06:00 Saudi time), which publishes the weekly edition "This Week in
+# Critical Care" without a Vercel build. This job used to run every day and every run that changed data
+# committed to main, which started a Vercel production build (8 builds in 7 days).
+#
+# Do not add a schedule or a push trigger back without a decision to run a second collection pipeline: it
+# would collect the same research twice. Run it by hand (Actions > Run workflow) to refresh this standalone
+# site once; that commit still triggers one Vercel build.
 on:
-  schedule:
-    - cron: "0 3 * * *" # 06:00 AST (KSA, UTC+3) daily
   workflow_dispatch: {}
-  push:
-    branches: [main]          # a push to any other branch used to run this job (and reset to main) - restrict it
-    paths:
-      - ".github/workflows/update.yml"
 
 permissions:
   contents: write
