@@ -871,11 +871,13 @@
     const formatted = d.toLocaleString(undefined, { dateStyle: "medium", timeStyle: "short" });
 
     updatedLine?.classList.remove("is-fresh", "is-delayed", "is-stale");
-    let health = "Daily refresh healthy";
-    if (ageHours > 72) {
-      health = "Update stale — daily refresh needs attention";
+    // The literature is published as one weekly edition (Fridays 06:00 KSA), so a feed is healthy for 7 days
+    // plus a day and a half of grace (204 h), delayed for the following 3.5 days, and stale after that.
+    let health = "Weekly edition current";
+    if (ageHours > 288) {
+      health = "Update stale — weekly refresh needs attention";
       updatedLine?.classList.add("is-stale");
-    } else if (ageHours > 36) {
+    } else if (ageHours > 204) {
       health = "Refresh delayed";
       updatedLine?.classList.add("is-delayed");
     } else {
