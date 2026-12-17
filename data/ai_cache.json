@@ -41,22 +41,16 @@
     "significance": "This single case indicates that angiotensin II may rapidly improve hemodynamics in calcium‑channel blocker overdose and reduce reliance on more invasive or prolonged therapies.",
     "rounds_takeaway": "Consider adding angiotensin II to the vasopressor regimen in patients with calcium‑channel blocker overdose when refractory vasoplegia persists despite standard therapy."
   },
+  "pmid:43122581": {
+    "key_stats": "n=34",
+    "summary": "A retrospective review of 34 ranolazine exposures reported to a single poison center found that most patients experienced mild hypotension, mild central nervous system depression, or QT interval prolongation. Only one patient required vasopressors and there was a single death in an intentional overdose. The majority of isolated ingestions were asymptomatic and double-dose ingestions were benign.",
+    "significance": "These findings suggest that ranolazine overdose is generally well tolerated, but larger or intentional ingestions can lead to significant illness. The data can help poison control centers and clinicians determine when to observe patients at home versus refer them for inpatient care.",
+    "rounds_takeaway": "Refer patients with large or intentional ranolazine ingestions to a healthcare facility for monitoring."
+  },
   "pmid:42977378": {
     "key_stats": "",
     "summary": "This article reviews ICU management of hemodynamically significant pulmonary embolism. It highlights that patients with right‑ventricular failure, hemodynamic instability, or cardiac arrest require advanced monitoring and intervention. Key points include rapid diagnosis, risk stratification, timely reperfusion, and tailored hemodynamic and respiratory support.",
     "significance": "Understanding these ICU strategies is important because pulmonary embolism can rapidly worsen right‑ventricular function and cause death. Applying a structured approach may improve outcomes in critically ill patients.",
-    "rounds_takeaway": ""
-  },
-  "pmid:43099305": {
-    "key_stats": "",
-    "summary": "A 22‑year‑old man suffered a low‑voltage electrical injury that led to out‑of‑hospital cardiac arrest. He was brought to the emergency department within 10 minutes, received immediate high‑quality CPR and multiple defibrillations, and achieved return of spontaneous circulation after the eighth cycle. He was admitted to the ICU, received comprehensive post‑cardiac‑arrest care, and was discharged after three days with complete neurological recovery.",
-    "significance": "This case illustrates that even low‑voltage electrical injuries can cause fatal arrhythmias, but rapid transport, high‑quality CPR, and thorough post‑arrest management can result in full neurological recovery. It underscores the importance of prompt, aggressive resuscitation in such scenarios.",
-    "rounds_takeaway": "Prioritize immediate transport and high‑quality CPR for patients with low‑voltage electrical injury who arrest outside the hospital."
-  },
-  "pmid:43068629": {
-    "key_stats": "",
-    "summary": "This review summarizes hemodynamic and ventilatory physiology for early-career intensivists, integrating recent trials and expert consensus. It explains how macro- and microcirculatory interactions, fluid responsiveness, vasopressor use, and mechanical ventilation principles inform bedside decisions. The article also discusses emerging topics such as patient self-inflicted lung injury and the role of pulmonary artery catheters.",
-    "significance": "Understanding these physiological principles helps clinicians tailor interventions to individual patients and avoid pitfalls of monitoring. It supports a physiology-guided approach that may improve patient outcomes.",
     "rounds_takeaway": ""
   },
   "pmid:43025806": {
@@ -451,6 +445,12 @@
   "pmid:42496126": {
     "summary": "This study looked at Japanese physiotherapists who worked with COVID-19 patients and found that direct contact with patients contributed to burnout, but this effect was partly buffered by appreciation and respect from patients and colleagues. The study suggests that organisational resources, such as reimbursement for care, may also play a role in burnout. Burnout prevalence was 19.4% among the physiotherapists.",
     "significance": "These findings are relevant for ICU clinical practice as they highlight the importance of organisational resources and staff appreciation in mitigating burnout among healthcare workers, particularly during high-stress situations like the COVID-19 pandemic."
+  },
+  "pmid:43099305": {
+    "key_stats": "",
+    "summary": "A 22‑year‑old man suffered a low‑voltage electrical injury that led to out‑of‑hospital cardiac arrest. He was brought to the emergency department within 10 minutes, received immediate high‑quality CPR and multiple defibrillations, and achieved return of spontaneous circulation after the eighth cycle. He was admitted to the ICU, received comprehensive post‑cardiac‑arrest care, and was discharged after three days with complete neurological recovery.",
+    "significance": "This case illustrates that even low‑voltage electrical injuries can cause fatal arrhythmias, but rapid transport, high‑quality CPR, and thorough post‑arrest management can result in full neurological recovery. It underscores the importance of prompt, aggressive resuscitation in such scenarios.",
+    "rounds_takeaway": "Prioritize immediate transport and high‑quality CPR for patients with low‑voltage electrical injury who arrest outside the hospital."
   },
   "pmid:42316265": {
     "summary": "A nationwide study in Switzerland found that women were more likely than men to have treatment limitations at ICU admission, but not during their stay. This difference varied by diagnosis, with trauma and cardiovascular conditions showing the largest gap. Women were more likely to have ceiling-of-care decisions based on patient wishes.",

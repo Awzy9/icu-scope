@@ -4,7 +4,7 @@
     <title>ICU Scope</title>
     <link>https://awzy9.github.io/icu-scope/</link>
     <description>Daily-updated ICU/critical-care literature and FOAMed, organized by organ system.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 14:02:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 09:14:08 +0000</lastBuildDate>
     <item>
       <title>Consent for intensive care research involving adults who lack decision-making capacity: A jurisdictional analysis of Australia's fragmented framework.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43068288/</link>
@@ -69,18 +69,18 @@
       <description></description>
     </item>
     <item>
-      <title>VR-Based Art-Making Intervention for Delirium Symptoms and Psychological Recovery in Coronary Intensive Care Patients: A Randomized Controlled Trial.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43134137/</link>
-      <guid isPermaLink="false">pmid:43134137</guid>
-      <category>Neurology</category>
-      <description>Patients in intensive care units frequently experience delirium, psychological distress and spiritual challenges that impair recovery. Although virtual reality (VR) interventions show psychological benefits, evidence on VR-based art-making interventions in critically ill patients remains limited. To evaluate the effects of a VR-based art-making intervention on delirium symptoms, anxiety, state anger, mental and spiritual recovery and physiological parameters in patients admitted to a coronary in</description>
-    </item>
-    <item>
       <title>Continuity of Delirium Care at ICU-to-Ward Transfer: A Rapid Review.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43182681/</link>
       <guid isPermaLink="false">pmid:43182681</guid>
       <category>Neurology</category>
       <description>Continuity of delirium assessment, management and communication during transitions from the intensive care unit (ICU) to general wards among adult ICU survivors remains poorly understood. To evaluate the continuity of delirium assessment, management and communication during transitions from the intensive care unit (ICU) to general wards among adult ICU survivors. We searched MEDLINE, EMBASE, CINAHL and Scopus from 2015 to 2025 using terms related to delirium, ICU discharge, patient transfer and </description>
+    </item>
+    <item>
+      <title>Positive Psychology Support for Families During Delirium in Critical Care: A Non-Randomised Historical-Control Study.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196161/</link>
+      <guid isPermaLink="false">pmid:43196161</guid>
+      <category>Neurology</category>
+      <description>Family members of patients with delirium in critical care may experience anxiety, depressive symptoms and trauma-related distress, while structured support for positive adaptation remains limited. To examine associations between a PERMA-based, nurse-led support protocol and posttraumatic growth, resilience, anxiety, depressive symptoms and posttraumatic stress symptoms among family members of patients with delirium in critical care. PERMA comprises Positive emotion, Engagement, Relationships, Me</description>
     </item>
     <item>
       <title>Discontinuation of Kidney-Protective Medication After Acute Kidney Injury Among Intensive Care Unit Patients in Denmark.</title>
@@ -118,13 +118,6 @@
       <description>Oral mucosal pressure injuries are an increasingly recognised but often underreported complication in mechanically ventilated critically ill patients, and evidence supporting Turkish assessment instruments remains limited. This methodological study evaluated the validity and reliability of the Turkish version of the Reaper Oral Mucosal Pressure Injury Scale (ROMPIS) in 45 critically ill patients with device-related oral mucosal pressure injury in a Turkish intensive care unit. Content validity w</description>
     </item>
     <item>
-      <title>Comparison of the Predictive Performance of the Braden, Jackson/Cubbin and COMHON Scales for Pressure Injury Risk Assessment in Critically Ill Patients.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43192984/</link>
-      <guid isPermaLink="false">pmid:43192984</guid>
-      <category>General Critical Care</category>
-      <description>Numerous risk assessment tools have been developed to identify patients at risk of pressure injury (PI), including the Braden, Norton and Waterlow scales. However, these general risk assessment tools have been criticized for their limited ability to capture the haemodynamic instability and intensive care unit (ICU)-specific treatment characteristics commonly observed in critically ill patients. This study aimed to compare the predictive performance of the Braden Scale, Jackson/Cubbin Scale and C</description>
-    </item>
-    <item>
       <title>Gut microbiome-based interventions to prevent ICU-acquired infections: A systematic review and meta-analysis.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43059105/</link>
       <guid isPermaLink="false">pmid:43059105</guid>
@@ -132,10 +125,17 @@
       <description>Gut microbiome colonization with potential pathogens is common and often precedes clinical infection in the intensive care unit (ICU). Two key gut microbiome-based interventions seek to prevent infections yet use opposite approaches: selective digestive decontamination (SDD) utilizes antibiotics to eliminate potential pathogens, whereas biotic supplementation (prebiotics, probiotics, or synbiotics) aims to enrich beneficial microbes. In the absence of randomized controlled trials (RCTs) directly</description>
     </item>
     <item>
+      <title>Coffee and atrial fibrillation</title>
+      <link>https://litfl.com/coffee-atrial-fibrillation-decaf-trial/</link>
+      <guid isPermaLink="false">https://litfl.com/coffee-atrial-fibrillation-decaf-trial/</guid>
+      <category>LITFL</category>
+      <description>Franz Wiesbauer Coffee and atrial fibrillation For years, we told patients with atrial fibrillation to stay away from coffee. Then a randomised trial tested that advice. Here's what the DECAF trial and the American Heart Association's 2026 statement on caffeine mean for your patients...</description>
+    </item>
+    <item>
       <title>Nutritional therapy in the critically ill patient with renal failure.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43194538/</link>
       <guid isPermaLink="false">pmid:43194538</guid>
-      <category>Renal</category>
+      <category>This Week</category>
       <description>Acute kidney injury (AKI) affects up to 60% of ICU patients, frequently occurring on top of chronic kidney disease (CKD) and a high prevalence of with malnutrition (50-80%). Although nutrition in renal failure has received increased attention in ICU trials, the underlying pathophysiological alterations have received less: how the kidney handles and metabolizes nutrients, and how nutrition affects renal function. We integrate recent pathophysiological insights and trial results into a phenotype-b</description>
     </item>
     <item>
@@ -144,6 +144,13 @@
       <guid isPermaLink="false">https://litfl.com/history-of-laryngoscopy-1967-2010/</guid>
       <category>LITFL</category>
       <description>Mike Cadogan History of laryngoscopy (1967–2010) History of laryngoscopy (1967–2010). Fibreoptic instrument design to the GlideScope, C-MAC and modern videolaryngoscopy.</description>
+    </item>
+    <item>
+      <title>The Case of the Needless Remedy</title>
+      <link>https://emcrit.org/emnerd/the-case-of-the-needless-remedy/</link>
+      <guid isPermaLink="false">https://emcrit.org/emnerd/the-case-of-the-needless-remedy/</guid>
+      <category>EMCrit</category>
+      <description>We have travelled this investigatory passage on many occasions. Another trial, another intervention, once again tested in a population that, for the most part, needed nothing more than anticoagulation alone. At this point I fear we are bordering on insanity. And yet, let us once again embark on this journey. The question of thrombolysis in […] EMCrit Project by Rory Spiegel .</description>
     </item>
     <item>
       <title>Bright Light Exposure in Patients Undergoing Non-cardiac Elective Surgery</title>
@@ -186,6 +193,104 @@
       <guid isPermaLink="false">https://clinicaltrials.gov/study/NCT07997769</guid>
       <category>Clinical Trial</category>
       <description>The goal of this clinical trial is to learn if tegileridine fumarate injection works to relieve pain in ICU patients who need a breathing machine (mechanical ventilation). It will also learn about the safety of tegileridine fumarate injection. The main questions it aims to answer are: Does tegileridine lower pain scores (CPOT) in participants on a breathing machine? What medical problems do participants have when taking tegileridine? How well do participants tolerate the drug, and how does it af</description>
+    </item>
+    <item>
+      <title>How I Do It: Point-of-Care Ultrasound During Cardiac Arrest.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43198661/</link>
+      <guid isPermaLink="false">pmid:43198661</guid>
+      <category>This Week</category>
+      <description>Cardiac arrest is a life-threatening and time-sensitive event in the critical care setting. The history and physical examination findings during resuscitation may be limited, and the etiology is often unknown at the moment that decisions must be made. Point-of-care ultrasound (POCUS) provides a practical bedside tool to guide diagnosis and management of the patient in cardiac arrest. POCUS can identify reversible causes, inform prognosis, and guide treatment. However, POCUS must be guided by the</description>
+    </item>
+    <item>
+      <title>Endotoxin mass, activity and lipoprotein binding in cardiogenic shock on VA-ECMO: a post-hoc analysis of the ECMORIX trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43197338/</link>
+      <guid isPermaLink="false">pmid:43197338</guid>
+      <category>This Week</category>
+      <description>In patients with cardiogenic shock, endotoxemia from gut translocation is a potential contributor to systemic inflammation. However, the endotoxin burden has not been fully described in this population. We aimed to determine whether endotoxemia was a significant contributor to systemic inflammation and to clinical outcomes in patients with severe cardiogenic shock requiring extracorporeal life support. Post-hoc analysis. Patients with cardiogenic shock supported by veno-arterial extracorporeal m</description>
+    </item>
+    <item>
+      <title>Potassium disorders after extracorporeal cardiopulmonary resuscitation for out-of-hospital cardiac Arrest.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43198780/</link>
+      <guid isPermaLink="false">pmid:43198780</guid>
+      <category>This Week</category>
+      <description>Potassium disorders frequently occur in intensive care unit (ICU) patients. However, evidence on potassium disorders in patients undergoing extracorporeal cardiopulmonary resuscitation (ECPR) for out-of-hospital cardiac arrest (OHCA) remains scarce. This study investigated associations of potassium disorders and trajectory with clinical outcomes in patients receiving ECPR for OHCA. We performed a secondary analysis of the retrospective multicenter SAVE-J II study, which included patients receivi</description>
+    </item>
+    <item>
+      <title>Vasodilation Modifies the Association Between Right Ventricular Dysfunction and Mortality in Cardiogenic Shock.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43197927/</link>
+      <guid isPermaLink="false">pmid:43197927</guid>
+      <category>This Week</category>
+      <description>Right ventricular (RV) dysfunction and pathologic vasodilation are each associated with adverse outcomes in cardiogenic shock, but their combined prognostic effect is uncertain. We tested whether vasodilation modifies the association between RV dysfunction and short-term mortality. We retrospectively studied 746 patients with cardiogenic shock and invasive hemodynamics at a single academic center (2015-2022). RV dysfunction was defined as pulmonary artery pulsatility index (PAPi) &lt;1 and vasodila</description>
+    </item>
+    <item>
+      <title>Circulating Dipeptidyl Peptidase 3 Is Associated With Mortality and Time to Extubation in a Multicenter Acute Hypoxemic Respiratory Failure Cohort.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196754/</link>
+      <guid isPermaLink="false">pmid:43196754</guid>
+      <category>This Week</category>
+      <description>Dipeptidyl peptidase 3 (DPP3) is a zinc metalloprotease that is released into circulation upon cellular injury and degrades components of the renin-angiotensin-aldosterone system. A novel anti-DPP3 antibody improved cardiac and renal function in animal models of shock. We evaluated circulating DPP3 (cDPP3) as a prognostic biomarker and potential therapeutic target in severe acute hypoxemic respiratory failure (AHRF) and acute respiratory distress syndrome (ARDS) and tested its association with i</description>
+    </item>
+    <item>
+      <title>Outcomes of Patients With Small Cell Lung Cancer Initiating First-Line Chemotherapy in the ICU Versus Outside the ICU.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196313/</link>
+      <guid isPermaLink="false">pmid:43196313</guid>
+      <category>This Week</category>
+      <description>BackgroundBecause of its mediastinal location and rapid progression, small-cell lung cancer (SCLC) can cause acute respiratory distress requiring intensive care unit (ICU) management. Urgent administration of first-line chemotherapy combining platinum salts and etoposide is justified during the ICU stay by the potential rapid regression of the tumor. However, the survival of patients hospitalized in the ICU at the time of diagnosis and treatment initiation has not been specifically studied.Metho</description>
+    </item>
+    <item>
+      <title>End-Tidal Alveolar Dead Space Fraction Calculated With Central Venous Pco2 Is Associated With Mortality Risk.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196776/</link>
+      <guid isPermaLink="false">pmid:43196776</guid>
+      <category>This Week</category>
+      <description>Higher end-tidal alveolar dead space fraction (AVDSf = [Paco2-PETco2]/Paco2) calculated with an arterial blood gas is strongly associated with mortality risk and fewer 28-day ventilator-free days (VFDs) in critically ill children. As arterial blood gases are used less frequently, we sought to determine if there is a similar association with mortality when a Pco2 drawn from a central venous catheter (CVC) is used to estimate AVDSf (AVDSfv). Retrospective, single-center observational study of chil</description>
+    </item>
+    <item>
+      <title>Ventilator Weaning Strategies in Acute and Acute-on-Chronic Respiratory Failure: A Systematic Review.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196252/</link>
+      <guid isPermaLink="false">pmid:43196252</guid>
+      <category>This Week</category>
+      <description>ObjectivesTo describe and synthesize available evidence on ventilator weaning strategies and their association with clinical outcomes in critically ill adults and children with acute or acute-on-chronic respiratory failure.DesignSystematic review reported following PRISMA guidelines. Protocol registered with PROSPERO (CRD42024533923).SettingIntensive care units. Studies enrolling patients managed outside ICUs were excluded.PatientsCritically ill adults and children with acute or acute-on-chronic</description>
+    </item>
+    <item>
+      <title>Sugar vs. salt in the ICU: A systematic review and meta-analysis of equiosmolar mannitol versus hypertonic saline for severe traumatic brain injury.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43198284/</link>
+      <guid isPermaLink="false">pmid:43198284</guid>
+      <category>This Week</category>
+      <description>Hypertonic saline and mannitol are widely used to treat raised intracranial pressure after traumatic brain injury, but uncertainty persists regarding their comparative efficacy. Differences in osmotic dosing across previous comparisons may confound treatment effects. We systematically evaluated equiosmolar hypertonic saline versus mannitol for severe traumatic brain injury. We searched PubMed, Scopus, Web of Science, the Cochrane Library, and ClinicalTrials.gov from inception through July 2026 w</description>
+    </item>
+    <item>
+      <title>Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43198583/</link>
+      <guid isPermaLink="false">pmid:43198583</guid>
+      <category>This Week</category>
+      <description>The antiviral oseltamivir is widely used for the treatment of critically ill patients with influenza. There is no evidence from randomised trials about its efficacy in critically ill patients. We aimed to investigate the efficacy of 5 days and 10 days of treatment with oseltamivir compared with no antiviral treatment on survival in critically ill patients with influenza. REMAP-CAP is a multicentre, open-label, randomised, controlled, Bayesian adaptive platform trial. Eligible participants were c</description>
+    </item>
+    <item>
+      <title>Oseltamivir for critically ill patients with influenza: a quandary, not a verdict.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43198582/</link>
+      <guid isPermaLink="false">pmid:43198582</guid>
+      <category>This Week</category>
+      <description></description>
+    </item>
+    <item>
+      <title>Economic and Regional Disparities in Critical Care Ultrasound Training, Equipment Access, and Implementation Barriers in China: A Nationwide Cross-Sectional Survey: Erratum.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196802/</link>
+      <guid isPermaLink="false">pmid:43196802</guid>
+      <category>This Week</category>
+      <description></description>
+    </item>
+    <item>
+      <title>Inhibition of acid sphingomyelinase mitigates hyperoxia-induced lung injury in experimental bronchopulmonary dysplasia.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43197314/</link>
+      <guid isPermaLink="false">pmid:43197314</guid>
+      <category>This Week</category>
+      <description>Bronchopulmonary dysplasia (BPD) is the most common chronic lung disease in children and continues to cause long-term respiratory morbidity. Despite improvements in neonatal care, effective pharmacological therapies to prevent BPD remain limited. Dysregulation of sphingolipid metabolism, particularly the accumulation of pro-apoptotic ceramides, may play a central role in BPD pathogenesis. To assess alterations in ceramide-generating enzymes in the lungs of preterm infants at risk of BPD, determi</description>
+    </item>
+    <item>
+      <title>A Straighter Line From Biomarker to Bedside: Value of Dipeptidyl Peptidase 3 for Future Work.</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43196790/</link>
+      <guid isPermaLink="false">pmid:43196790</guid>
+      <category>This Week</category>
+      <description></description>
     </item>
     <item>
       <title>Comparison of Norepinephrine Alone and Norepinephrine Plus Vasopressin in Patients With Septic Shock</title>
@@ -307,27 +412,6 @@
       <description>Burn injuries represent a significant source of morbidity and mortality in the United States. Patients with neurological disorders, especially epilepsy, are at increased risk of sustaining burn injuries due to episodes of impaired consciousness; however, the complication profile and clinical outcomes of burn injuries in this population remain incompletely characterized. This study attempts to assess the complication profile of burn patients with epilepsy. This retrospective multicenter cohort st</description>
     </item>
     <item>
-      <title>Knowledge, attitudes, and practices for solid waste recycling among Hong Kong intensive care unit healthcare professionals.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43188908/</link>
-      <guid isPermaLink="false">pmid:43188908</guid>
-      <category>This Week</category>
-      <description>A substantial proportion of non-infectious waste generated in intensive care units (ICUs) is recyclable, but this potential is not being fully realised. This study aimed to examine knowledge, attitudes, and practices regarding recycling among ICU healthcare professionals (HCPs) and identify potential factors associated with recycling behaviour. This cross-sectional survey was conducted among HCPs working in Hong Kong ICUs. Univariate analyses were performed to identify potential factors associat</description>
-    </item>
-    <item>
-      <title>Incidence and Risk Factors of Incontinence-Associated Dermatitis Among Adult ICU Patients: A Systematic Review and Meta-Analysis.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43194640/</link>
-      <guid isPermaLink="false">pmid:43194640</guid>
-      <category>This Week</category>
-      <description>To systematically evaluate the incidence of incontinence-associated dermatitis (IAD) among adult patients in intensive care units (ICUs) and to identify factors associated with its occurrence. CNKI, VIP, WanFang Data, the China Biology Medicine database, Web of Science, PubMed, the Cochrane Library and Embase were searched for observational studies investigating the incidence of IAD and its associated factors in adult ICU patients. The search covered the period from database inception to 31 Dece</description>
-    </item>
-    <item>
-      <title>Changes in end-of-life care and the​ documentation of treatment limitations in a surgical intensive care unit: a 15-Year retrospective analysis.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43194056/</link>
-      <guid isPermaLink="false">pmid:43194056</guid>
-      <category>This Week</category>
-      <description>With an aging population and advances in intensive care medicine, decisions regarding the continuation or limitation of life-sustaining treatment are becoming increasingly relevant in intensive care units. In this context, patient autonomy and structured decision-making processes play a central role in end-of-life care. The aim of this study was to investigate long-term changes in end-of-life care in surgical intensive care units at a university hospital. This single-center, retrospective cohort</description>
-    </item>
-    <item>
       <title>Society of Critical Care Medicine Presidential Address-55th Annual Congress, March 2026: Erratum.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43191151/</link>
       <guid isPermaLink="false">pmid:43191151</guid>
@@ -338,90 +422,6 @@
       <title>Febrile stroke and HLH in the ICU? Skin in the game.</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43190728/</link>
       <guid isPermaLink="false">pmid:43190728</guid>
-      <category>This Week</category>
-      <description></description>
-    </item>
-    <item>
-      <title>Intraoperative haemoadsorption in infective endocarditis: internal inconsistencies in the mortality data and confounding by calendar period.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43190925/</link>
-      <guid isPermaLink="false">pmid:43190925</guid>
-      <category>This Week</category>
-      <description></description>
-    </item>
-    <item>
-      <title>Epinephrine in Pre-Hospital Trauma – Helpful or Harmful?</title>
-      <link>https://rebelem.com/epi-in-trauma/</link>
-      <guid isPermaLink="false">https://rebelem.com/epi-in-trauma/</guid>
-      <category>REBEL EM</category>
-      <description>Does epinephrine improve survival in traumatic cardiac arrest? This review examines the role of prehospital epinephrine in traumatic cardiac arrest and its association with survival to hospital discharge, including outcomes in patients with blunt and penetrating trauma. The post Epinephrine in Pre-Hospital Trauma – Helpful or Harmful? appeared first on REBEL EM - Emergency Medicine Blog .</description>
-    </item>
-    <item>
-      <title>Phase 2 Study of Isupartob Sodium in Patients With Sepsis</title>
-      <link>https://clinicaltrials.gov/study/NCT07990606</link>
-      <guid isPermaLink="false">https://clinicaltrials.gov/study/NCT07990606</guid>
-      <category>Clinical Trial</category>
-      <description>This is a Phase 2 randomized, double-blind, placebo-controlled study in patients with sepsis assessing the efficacy, safety, pharmacodynamics and pharmacokinetics of isupartob sodium when administered continuously for up to 120 hours via intravenous infusion.</description>
-    </item>
-    <item>
-      <title>Family Voice Recordings for Patients in Intensive Care After Ischemic Stroke</title>
-      <link>https://clinicaltrials.gov/study/NCT07990957</link>
-      <guid isPermaLink="false">https://clinicaltrials.gov/study/NCT07990957</guid>
-      <category>Clinical Trial</category>
-      <description>This study examined whether listening to recorded messages from family members affected delirium (sudden confusion), agitation, and length of stay in the intensive care unit (ICU) among patients with ischemic stroke. Participants were assigned by chance to one of two groups. The intervention group received routine ICU care and listened to five-minute recordings from family members twice a day for three days. The messages reminded patients of the current date and offered reassurance and encourage</description>
-    </item>
-    <item>
-      <title>Extracellular Vesicle Treatment for Acute Respiratory Distress Syndrome (ARDS) (EXTINGUISH ARDS)</title>
-      <link>https://clinicaltrials.gov/study/NCT05354141</link>
-      <guid isPermaLink="false">https://clinicaltrials.gov/study/NCT05354141</guid>
-      <category>Clinical Trial</category>
-      <description>To evaluate the safety and efficacy of intravenous (IV) administration of human bone marrow mesenchymal stromal cell (bmMSC) derived extracellular vesicle (EV) enriched secretome product, DB-2Q, versus placebo for the treatment of hospitalized patients with moderate-to-severe Acute Respiratory Distress Syndrome (ARDS).</description>
-    </item>
-    <item>
-      <title>SOFA-2 Score in Turkish ICUs</title>
-      <link>https://clinicaltrials.gov/study/NCT07338240</link>
-      <guid isPermaLink="false">https://clinicaltrials.gov/study/NCT07338240</guid>
-      <category>Clinical Trial</category>
-      <description>This study aims to evaluate how well a new scoring system called the Sequential Organ Failure Assessment-2 (SOFA-2) works in adult intensive care units in Türkiye. SOFA-2 is designed to measure the severity of organ dysfunction in critically ill patients using routinely collected clinical and laboratory data. It is an updated version of the original SOFA score and reflects modern intensive care practices. In this multicenter observational study, adult patients admitted to participating intensive</description>
-    </item>
-    <item>
-      <title>SQuISH-COVID: A Pilot Study</title>
-      <link>https://clinicaltrials.gov/study/NCT04372472</link>
-      <guid isPermaLink="false">https://clinicaltrials.gov/study/NCT04372472</guid>
-      <category>Clinical Trial</category>
-      <description>This is a single-site prospective study to evaluate the diagnostic performance of the investigational SeptiScan System for patients presenting to the Emergency Department with signs or suspicion of COVID-19 or other infectious respiratory diseases.</description>
-    </item>
-    <item>
-      <title>Evaluation of Different Bedside Ultrasound Methods in the Assessment of Congestion During Continuous Renal Replacement Therapy</title>
-      <link>https://clinicaltrials.gov/study/NCT07993362</link>
-      <guid isPermaLink="false">https://clinicaltrials.gov/study/NCT07993362</guid>
-      <category>Clinical Trial</category>
-      <description>This study aims to improve our understanding of bedside ultrasound methods in assessing fluid congestion during continuous renal replacement therapy (CRRT, a common procedure to replace the function of the failing kidney's) in the ICU. Participation in this study is voluntary. This leaflet explains the study's purpose, procedures, and your rights. Please take your time to decide, and feel free to ask any questions. What is the Purpose of the Study? The study will evaluate the effectiveness of be</description>
-    </item>
-    <item>
-      <title>Critical Care Evidence Updates – November 2026</title>
-      <link>https://www.thebottomline.org.uk/blog/critical-care-evidence-updates-november-2026/</link>
-      <guid isPermaLink="false">https://www.thebottomline.org.uk/blog/critical-care-evidence-updates-november-2026/</guid>
-      <category>The Bottom Line</category>
-      <description>What’s new in the Critical Care literature – monthly updates</description>
-    </item>
-    <item>
-      <title>Emergency Evidence Updates – November 2026</title>
-      <link>https://www.thebottomline.org.uk/blog/emergency-evidence-updates-november-2026/</link>
-      <guid isPermaLink="false">https://www.thebottomline.org.uk/blog/emergency-evidence-updates-november-2026/</guid>
-      <category>The Bottom Line</category>
-      <description>What’s new in the Critical Care literature – monthly updates</description>
-    </item>
-    <item>
-      <title>Therapeutic plasma exchange in adults with septic shock: an open-label, nonrandomized, phase 1 dose-escalation study.</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43184879/</link>
-      <guid isPermaLink="false">pmid:43184879</guid>
-      <category>This Week</category>
-      <description>There are limited pharmacologic interventions in adult patients with septic shock. Therapeutic plasma exchange (TPE) in these patients is theorized to remove multiple toxic mediators, including endotoxins, activated complement, proinflammatory cytokines, and pro-coagulant factors, but evidence is lacking. We aimed to determine the maximum tolerated dose (MTD) for TPE and describe the safety, feasibility, and preliminary clinical efficacy signs to inform future large-scale studies. We conducted a</description>
-    </item>
-    <item>
-      <title>Gastric distension after cardiac arrest: Marker, mediator, or bystander?</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43186845/</link>
-      <guid isPermaLink="false">pmid:43186845</guid>
       <category>This Week</category>
       <description></description>
     </item>

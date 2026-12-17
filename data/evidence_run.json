@@ -1,13 +1,25 @@
 {
  "command": "fetch",
- "finished_at": "2026-12-16T14:02:50+00:00",
- "duration_s": 815.6,
+ "finished_at": "2026-12-17T09:14:08+00:00",
+ "duration_s": 795.9,
  "http_requests": 756,
- "http_retries": 48,
+ "http_retries": 47,
  "source_errors": [
   {
    "host": "www.ebi.ac.uk",
+   "reason": "HTTP 500"
+  },
+  {
+   "host": "www.ebi.ac.uk",
+   "reason": "HTTP 500"
+  },
+  {
+   "host": "www.ebi.ac.uk",
    "reason": "HTTP 503"
+  },
+  {
+   "host": "www.ebi.ac.uk",
+   "reason": "HTTP 500"
   },
   {
    "host": "www.ebi.ac.uk",
@@ -15,21 +27,20 @@
   }
  ],
  "stats": {
-  "records_created": 53,
+  "records_created": 57,
   "auto_published": 36,
-  "pending_review": 17,
+  "pending_review": 22,
   "failed_verification": 1,
-  "alerts": 1,
-  "held_back": 2096,
-  "study_type_harmonized": 60,
-  "ai_failed_validation": 54,
-  "ai_auto_validated": 256
+  "held_back": 2120,
+  "study_type_harmonized": 62,
+  "ai_auto_validated": 256,
+  "ai_failed_validation": 55
  },
  "states": {
-  "unverified": 24,
-  "pending_review": 1749,
+  "unverified": 23,
+  "pending_review": 1771,
   "verified": 0,
-  "published": 4050,
+  "published": 4086,
   "updated": 8,
   "under_investigation": 5,
   "retracted": 0,
